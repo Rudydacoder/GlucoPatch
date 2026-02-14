@@ -1,0 +1,1156 @@
+﻿[ +747 ms] Unable to locate an Android SDK.
+[  +15 ms] Artifact Instance of 'MaterialFonts' is not required, skipping update.
+[        ] Artifact Instance of 'GradleWrapper' is not required, skipping update.
+[        ] Artifact Instance of 'AndroidGenSnapshotArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'AndroidInternalBuildArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IOSEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterWebSdk' is not required, skipping update.
+[   +1 ms] Artifact Instance of 'LegacyCanvasKitRemover' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterSdk' is not required, skipping update.
+[        ] Artifact Instance of 'WindowsEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'MacOSEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'LinuxEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'LinuxFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'MacOSFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterRunnerSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterRunnerDebugSymbols' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FontSubsetArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'PubDependencies' is not required, skipping update.
+[   +2 ms] executing: [C:\flutter/] git -c log.showSignature=false log HEAD -n 1 --pretty=format:%ad --date=iso
+[ +130 ms] Exit code 0 from: git -c log.showSignature=false log HEAD -n 1 --pretty=format:%ad --date=iso
+[        ] 2026-01-28 13:43:12 -0800
+[  +17 ms] Artifact Instance of 'AndroidGenSnapshotArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'AndroidInternalBuildArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IOSEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterWebSdk' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterEngineStamp' is not required, skipping update.
+[        ] Artifact Instance of 'LegacyCanvasKitRemover' is not required, skipping update.
+[   +2 ms] Artifact Instance of 'WindowsEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'MacOSEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'LinuxEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'LinuxFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'MacOSFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterRunnerSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterRunnerDebugSymbols' is not required, skipping update.
+[  +67 ms] Artifact Instance of 'MaterialFonts' is not required, skipping update.
+[        ] Artifact Instance of 'GradleWrapper' is not required, skipping update.
+[        ] Artifact Instance of 'AndroidGenSnapshotArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'AndroidInternalBuildArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IOSEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterWebSdk' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterEngineStamp' is not required, skipping update.
+[        ] Artifact Instance of 'LegacyCanvasKitRemover' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterSdk' is not required, skipping update.
+[   +2 ms] Artifact Instance of 'MacOSEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'LinuxEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'LinuxFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'MacOSFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterRunnerSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterRunnerDebugSymbols' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FontSubsetArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'PubDependencies' is not required, skipping update.
+[  +19 ms] executing: [C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)/] C:\flutter\bin\cache\dart-sdk\bin\dart pub --suppress-analytics --directory . get --example
+Resolving dependencies...
+Downloading packages...
+  _fe_analyzer_shared 91.0.0 (94.0.0 available)
+  analyzer 8.4.1 (10.0.2 available)
+  characters 1.4.0 (1.4.1 available)
+  ffi 2.1.5 (2.2.0 available)
+  image 4.5.4 (4.7.2 available)
+  matcher 0.12.17 (0.12.18 available)
+  material_color_utilities 0.11.1 (0.13.0 available)
+  meta 1.17.0 (1.18.1 available)
+  sqlite3 3.1.4 (3.1.5 available)
+  test 1.26.3 (1.29.0 available)
+  test_api 0.7.7 (0.7.9 available)
+  test_core 0.6.12 (0.6.15 available)
+Got dependencies!
+12 packages have newer versions incompatible with dependency constraints.
+Try `flutter pub outdated` for more information.
+[+1593 ms] Found plugin vibration at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\vibration-3.1.6\
+[  +11 ms] Found plugin device_info_plus at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\device_info_plus-12.3.0\
+[  +41 ms] Found plugin sqflite at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\sqflite-2.4.2\
+[   +6 ms] Found plugin sqflite_darwin at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\sqflite_darwin-2.4.2\
+[   +2 ms] Found plugin sqflite_android at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\sqflite_android-2.4.2+2\
+[   +2 ms] Found plugin shared_preferences at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\shared_preferences-2.5.4\
+[   +5 ms] Found plugin shared_preferences_windows at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\shared_preferences_windows-2.4.1\
+[   +5 ms] Found plugin path_provider_windows at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_windows-2.3.0\
+[   +6 ms] Found plugin shared_preferences_web at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\shared_preferences_web-2.4.3\
+[   +3 ms] Found plugin shared_preferences_linux at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\shared_preferences_linux-2.4.1\
+[   +3 ms] Found plugin path_provider_linux at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_linux-2.2.1\
+[   +6 ms] Found plugin shared_preferences_foundation at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\shared_preferences_foundation-2.5.6\
+[   +5 ms] Found plugin shared_preferences_android at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\shared_preferences_android-2.4.20\
+[   +5 ms] Found plugin share_plus at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\share_plus-12.0.1\
+[   +3 ms] Found plugin url_launcher_windows at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\url_launcher_windows-3.1.5\
+[   +5 ms] Found plugin url_launcher_web at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\url_launcher_web-2.4.2\
+[   +2 ms] Found plugin url_launcher_linux at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\url_launcher_linux-3.2.2\
+[   +6 ms] Found plugin path_provider at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider-2.1.5\
+[   +4 ms] Found plugin path_provider_foundation at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_foundation-2.6.0\
+[   +7 ms] Found plugin path_provider_android at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_android-2.2.22\
+[   +8 ms] Found plugin rive_native at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\rive_native-0.1.2\
+[   +7 ms] Found plugin printing at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\printing-5.14.2\
+[  +18 ms] Found plugin permission_handler at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\permission_handler-12.0.1\
+[   +1 ms] Found plugin permission_handler_windows at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\permission_handler_windows-0.2.1\
+[   +2 ms] Found plugin permission_handler_html at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\permission_handler_html-0.1.3+5\
+[   +1 ms] Found plugin permission_handler_apple at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\permission_handler_apple-9.4.7\
+[   +1 ms] Found plugin permission_handler_android at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\permission_handler_android-13.0.1\
+[   +4 ms] Found plugin integration_test at C:\flutter\packages\integration_test\
+[   +8 ms] Found plugin image_picker at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker-1.2.1\
+[   +2 ms] Found plugin image_picker_windows at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_windows-0.2.2\
+[   +3 ms] Found plugin file_selector_windows at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\file_selector_windows-0.9.3+5\
+[   +2 ms] Found plugin image_picker_macos at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_macos-0.2.2+1\
+[   +1 ms] Found plugin file_selector_macos at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\file_selector_macos-0.9.5\
+[   +2 ms] Found plugin image_picker_linux at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_linux-0.2.2\
+[   +3 ms] Found plugin file_selector_linux at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\file_selector_linux-0.9.4\
+[   +3 ms] Found plugin image_picker_ios at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_ios-0.8.13+6\
+[   +4 ms] Found plugin image_picker_for_web at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_for_web-3.1.1\
+[   +3 ms] Found plugin image_picker_android at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_android-0.8.13+13\
+[   +5 ms] Found plugin flutter_plugin_android_lifecycle at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\flutter_plugin_android_lifecycle-2.0.33\
+[  +50 ms] Found plugin flutter_blue_plus at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\flutter_blue_plus-2.1.0\
+[   +1 ms] Found plugin flutter_blue_plus_winrt at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\flutter_blue_plus_winrt-0.0.18\
+[   +3 ms] Found plugin flutter_blue_plus_web at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\flutter_blue_plus_web-8.1.0\
+[   +1 ms] Found plugin flutter_blue_plus_linux at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\flutter_blue_plus_linux-8.1.0\
+[   +3 ms] Found plugin flutter_blue_plus_darwin at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\flutter_blue_plus_darwin-8.1.0\
+[   +2 ms] Found plugin flutter_blue_plus_android at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\flutter_blue_plus_android-8.1.0\
+[   +4 ms] Found plugin file_picker at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\file_picker-10.3.10\
+[ +184 ms] Found plugin vibration at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\vibration-3.1.6\
+[   +3 ms] Found plugin device_info_plus at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\device_info_plus-12.3.0\
+[  +21 ms] Found plugin sqflite at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\sqflite-2.4.2\
+[   +4 ms] Found plugin sqflite_darwin at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\sqflite_darwin-2.4.2\
+[   +9 ms] Found plugin sqflite_android at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\sqflite_android-2.4.2+2\
+[   +1 ms] Found plugin shared_preferences at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\shared_preferences-2.5.4\
+[   +1 ms] Found plugin shared_preferences_windows at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\shared_preferences_windows-2.4.1\
+[   +2 ms] Found plugin path_provider_windows at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_windows-2.3.0\
+[   +2 ms] Found plugin shared_preferences_web at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\shared_preferences_web-2.4.3\
+[   +1 ms] Found plugin shared_preferences_linux at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\shared_preferences_linux-2.4.1\
+[   +1 ms] Found plugin path_provider_linux at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_linux-2.2.1\
+[   +1 ms] Found plugin shared_preferences_foundation at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\shared_preferences_foundation-2.5.6\
+[   +1 ms] Found plugin shared_preferences_android at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\shared_preferences_android-2.4.20\
+[        ] Found plugin share_plus at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\share_plus-12.0.1\
+[   +1 ms] Found plugin url_launcher_windows at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\url_launcher_windows-3.1.5\
+[   +3 ms] Found plugin url_launcher_web at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\url_launcher_web-2.4.2\
+[   +2 ms] Found plugin url_launcher_linux at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\url_launcher_linux-3.2.2\
+[   +5 ms] Found plugin path_provider at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider-2.1.5\
+[   +1 ms] Found plugin path_provider_foundation at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_foundation-2.6.0\
+[   +2 ms] Found plugin path_provider_android at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_android-2.2.22\
+[   +3 ms] Found plugin rive_native at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\rive_native-0.1.2\
+[   +4 ms] Found plugin printing at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\printing-5.14.2\
+[  +14 ms] Found plugin permission_handler at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\permission_handler-12.0.1\
+[   +2 ms] Found plugin permission_handler_windows at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\permission_handler_windows-0.2.1\
+[   +2 ms] Found plugin permission_handler_html at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\permission_handler_html-0.1.3+5\
+[   +2 ms] Found plugin permission_handler_apple at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\permission_handler_apple-9.4.7\
+[   +2 ms] Found plugin permission_handler_android at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\permission_handler_android-13.0.1\
+[   +3 ms] Found plugin integration_test at C:\flutter\packages\integration_test\
+[  +11 ms] Found plugin image_picker at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker-1.2.1\
+[   +2 ms] Found plugin image_picker_windows at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_windows-0.2.2\
+[   +7 ms] Found plugin file_selector_windows at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\file_selector_windows-0.9.3+5\
+[   +6 ms] Found plugin image_picker_macos at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_macos-0.2.2+1\
+[   +2 ms] Found plugin file_selector_macos at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\file_selector_macos-0.9.5\
+[   +2 ms] Found plugin image_picker_linux at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_linux-0.2.2\
+[   +1 ms] Found plugin file_selector_linux at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\file_selector_linux-0.9.4\
+[   +2 ms] Found plugin image_picker_ios at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_ios-0.8.13+6\
+[   +3 ms] Found plugin image_picker_for_web at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_for_web-3.1.1\
+[   +3 ms] Found plugin image_picker_android at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_android-0.8.13+13\
+[   +1 ms] Found plugin flutter_plugin_android_lifecycle at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\flutter_plugin_android_lifecycle-2.0.33\
+[  +50 ms] Found plugin flutter_blue_plus at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\flutter_blue_plus-2.1.0\
+[   +1 ms] Found plugin flutter_blue_plus_winrt at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\flutter_blue_plus_winrt-0.0.18\
+[   +1 ms] Found plugin flutter_blue_plus_web at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\flutter_blue_plus_web-8.1.0\
+[   +1 ms] Found plugin flutter_blue_plus_linux at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\flutter_blue_plus_linux-8.1.0\
+[   +3 ms] Found plugin flutter_blue_plus_darwin at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\flutter_blue_plus_darwin-8.1.0\
+[   +1 ms] Found plugin flutter_blue_plus_android at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\flutter_blue_plus_android-8.1.0\
+[   +3 ms] Found plugin file_picker at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\file_picker-10.3.10\
+[  +55 ms] Found plugin vibration at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\vibration-3.1.6\
+[   +2 ms] Found plugin device_info_plus at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\device_info_plus-12.3.0\
+[  +23 ms] Found plugin sqflite at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\sqflite-2.4.2\
+[   +3 ms] Found plugin sqflite_darwin at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\sqflite_darwin-2.4.2\
+[        ] Found plugin sqflite_android at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\sqflite_android-2.4.2+2\
+[        ] Found plugin shared_preferences at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\shared_preferences-2.5.4\
+[   +1 ms] Found plugin shared_preferences_windows at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\shared_preferences_windows-2.4.1\
+[   +1 ms] Found plugin path_provider_windows at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_windows-2.3.0\
+[   +1 ms] Found plugin shared_preferences_web at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\shared_preferences_web-2.4.3\
+[   +2 ms] Found plugin shared_preferences_linux at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\shared_preferences_linux-2.4.1\
+[   +4 ms] Found plugin path_provider_linux at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_linux-2.2.1\
+[   +4 ms] Found plugin shared_preferences_foundation at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\shared_preferences_foundation-2.5.6\
+[   +3 ms] Found plugin shared_preferences_android at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\shared_preferences_android-2.4.20\
+[   +3 ms] Found plugin share_plus at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\share_plus-12.0.1\
+[   +3 ms] Found plugin url_launcher_windows at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\url_launcher_windows-3.1.5\
+[   +5 ms] Found plugin url_launcher_web at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\url_launcher_web-2.4.2\
+[   +2 ms] Found plugin url_launcher_linux at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\url_launcher_linux-3.2.2\
+[   +5 ms] Found plugin path_provider at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider-2.1.5\
+[   +4 ms] Found plugin path_provider_foundation at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_foundation-2.6.0\
+[   +5 ms] Found plugin path_provider_android at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_android-2.2.22\
+[   +9 ms] Found plugin rive_native at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\rive_native-0.1.2\
+[  +11 ms] Found plugin printing at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\printing-5.14.2\
+[  +30 ms] Found plugin permission_handler at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\permission_handler-12.0.1\
+[   +2 ms] Found plugin permission_handler_windows at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\permission_handler_windows-0.2.1\
+[   +5 ms] Found plugin permission_handler_html at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\permission_handler_html-0.1.3+5\
+[   +3 ms] Found plugin permission_handler_apple at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\permission_handler_apple-9.4.7\
+[   +3 ms] Found plugin permission_handler_android at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\permission_handler_android-13.0.1\
+[   +6 ms] Found plugin integration_test at C:\flutter\packages\integration_test\
+[   +9 ms] Found plugin image_picker at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker-1.2.1\
+[   +2 ms] Found plugin image_picker_windows at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_windows-0.2.2\
+[   +5 ms] Found plugin file_selector_windows at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\file_selector_windows-0.9.3+5\
+[   +4 ms] Found plugin image_picker_macos at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_macos-0.2.2+1\
+[   +4 ms] Found plugin file_selector_macos at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\file_selector_macos-0.9.5\
+[   +2 ms] Found plugin image_picker_linux at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_linux-0.2.2\
+[   +3 ms] Found plugin file_selector_linux at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\file_selector_linux-0.9.4\
+[   +3 ms] Found plugin image_picker_ios at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_ios-0.8.13+6\
+[   +2 ms] Found plugin image_picker_for_web at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_for_web-3.1.1\
+[   +3 ms] Found plugin image_picker_android at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_android-0.8.13+13\
+[   +2 ms] Found plugin flutter_plugin_android_lifecycle at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\flutter_plugin_android_lifecycle-2.0.33\
+[  +40 ms] Found plugin flutter_blue_plus at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\flutter_blue_plus-2.1.0\
+[   +3 ms] Found plugin flutter_blue_plus_winrt at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\flutter_blue_plus_winrt-0.0.18\
+[   +4 ms] Found plugin flutter_blue_plus_web at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\flutter_blue_plus_web-8.1.0\
+[   +2 ms] Found plugin flutter_blue_plus_linux at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\flutter_blue_plus_linux-8.1.0\
+[   +5 ms] Found plugin flutter_blue_plus_darwin at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\flutter_blue_plus_darwin-8.1.0\
+[   +1 ms] Found plugin flutter_blue_plus_android at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\flutter_blue_plus_android-8.1.0\
+[   +4 ms] Found plugin file_picker at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\file_picker-10.3.10\
+[  +21 ms] Generating C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\android\app\src\main\java\io\flutter\plugins\GeneratedPluginRegistrant.java
+[   +3 ms] Skipping generating GeneratedPluginRegistrant.java because it is up-to-date.
+[   +6 ms] Skipping generating generated_plugin_registrant.h because it is up-to-date.
+[   +1 ms] Skipping generating generated_plugin_registrant.cc because it is up-to-date.
+[   +1 ms] Skipping generating generated_plugins.cmake because it is up-to-date.
+[   +2 ms] Skipping generating generated_plugin_registrant.h because it is up-to-date.
+[   +2 ms] Skipping generating generated_plugin_registrant.cc because it is up-to-date.
+[   +2 ms] Skipping generating generated_plugins.cmake because it is up-to-date.
+[   +5 ms] Skipping generating GeneratedPluginRegistrant.h because it is up-to-date.
+[   +2 ms] Skipping generating GeneratedPluginRegistrant.m because it is up-to-date.
+[   +1 ms] Skipping generating GeneratedPluginRegistrant.swift because it is up-to-date.
+[ +161 ms] executing: C:\Program Files (x86)\Microsoft Visual Studio\Installer\vswhere.exe -format json -products * -utf8 -latest -version 16 -requires Microsoft.VisualStudio.Workload.NativeDesktop Microsoft.VisualStudio.Component.VC.Tools.x86.x64 Microsoft.VisualStudio.Component.VC.CMake.Project
+[  +79 ms] Exit code 0 from: C:\Program Files (x86)\Microsoft Visual Studio\Installer\vswhere.exe -format json -products * -utf8 -latest -version 16 -requires Microsoft.VisualStudio.Workload.NativeDesktop Microsoft.VisualStudio.Component.VC.Tools.x86.x64 Microsoft.VisualStudio.Component.VC.CMake.Project
+[        ] []
+[        ] executing: C:\Program Files (x86)\Microsoft Visual Studio\Installer\vswhere.exe -format json -products * -utf8 -latest -version 16 -requires Microsoft.VisualStudio.Workload.VCTools Microsoft.VisualStudio.Component.VC.Tools.x86.x64 Microsoft.VisualStudio.Component.VC.CMake.Project
+[  +66 ms] Exit code 0 from: C:\Program Files (x86)\Microsoft Visual Studio\Installer\vswhere.exe -format json -products * -utf8 -latest -version 16 -requires Microsoft.VisualStudio.Workload.VCTools Microsoft.VisualStudio.Component.VC.Tools.x86.x64 Microsoft.VisualStudio.Component.VC.CMake.Project
+[        ] [
+             {
+               "instanceId": "7873373f",
+               "installDate": "2025-11-20T14:08:56Z",
+               "installationName": "VisualStudio/17.14.21+36717.8.-november.2025-",
+               "installationPath": "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools",
+               "installationVersion": "17.14.36717.8",
+               "productId": "Microsoft.VisualStudio.Product.BuildTools",
+               "productPath": "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\Common7\\Tools\\LaunchDevCmd.bat",
+               "state": 4294967295,
+               "isComplete": true,
+               "isLaunchable": true,
+               "isPrerelease": false,
+               "isRebootRequired": false,
+               "displayName": "Visual Studio Build Tools 2022",
+               "description": "The Visual Studio Build Tools allows you to build native and managed MSBuild-based applications without requiring the Visual Studio IDE. There are options to install the Visual C++ compilers and libraries, MFC, ATL, and C++/CLI support.",
+               "channelId": "VisualStudio.17.Release",
+               "channelUri": "https://aka.ms/vs/17/release/channel",
+               "enginePath": "C:\\Program Files (x86)\\Microsoft Visual Studio\\Installer\\resources\\app\\ServiceHub\\Services\\Microsoft.VisualStudio.Setup.Service",
+               "installedChannelId": "VisualStudio.17.Release",
+               "installedChannelUri": "https://aka.ms/vs/17/release/channel",
+               "releaseNotes": "https://docs.microsoft.com/en-us/visualstudio/releases/2022/release-notes-v17.14#17.14.21",
+               "resolvedInstallationPath": "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools",
+               "thirdPartyNotices": "https://go.microsoft.com/fwlink/?LinkId=661288",
+               "updateDate": "2025-11-20T14:08:56.0941481Z",
+               "catalog": {
+                 "buildBranch": "d17.14",
+                 "buildVersion": "17.14.36717.8",
+                 "id": "VisualStudio/17.14.21+36717.8.-november.2025-",
+                 "localBuild": "build-lab",
+                 "manifestName": "VisualStudio",
+                 "manifestType": "installer",
+                 "productDisplayVersion": "17.14.21 (November 2025)",
+                 "productLine": "Dev17",
+                 "productLineVersion": "2022",
+                 "productMilestone": "RTW",
+                 "productMilestoneIsPreRelease": "False",
+                 "productName": "Visual Studio",
+                 "productPatchVersion": "21",
+                 "productPreReleaseMilestoneSuffix": "1.0",
+                 "productReleaseNameSuffix": "(November 2025)",
+                 "productSemanticVersion": "17.14.21+36717.8.-november.2025-",
+                 "requiredEngineVersion": "3.14.2086.54749"
+               },
+               "properties": {
+                 "campaignId": "",
+                 "channelManifestId": "VisualStudio.17.Release/17.14.21+36717.8.-november.2025-",
+                 "includeRecommended": "0",
+                 "nickname": "",
+                 "setupEngineFilePath": "C:\\Program Files (x86)\\Microsoft Visual Studio\\Installer\\setup.exe"
+               }
+             }
+           ]
+[   +6 ms] Building Windows application...
+[  +10 ms] executing: C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe -S C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\windows -B C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\build\windows\x64 -G Visual Studio 17 2022 -A x64 -DFLUTTER_TARGET_PLATFORM=windows-x64
+[ +122 ms] -- Selecting Windows SDK version 10.0.26100.0 to target Windows 10.0.26200.
+[+2370 ms] -- The CXX compiler identification is MSVC 19.44.35221.0
+[  +75 ms] -- Detecting CXX compiler ABI info
+[+1904 ms] -- Detecting CXX compiler ABI info - done
+[  +99 ms] -- Check for working CXX compiler: C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/cl.exe - skipped
+[   +1 ms] -- Detecting CXX compile features
+[   +2 ms] -- Detecting CXX compile features - done
+flutter : [  +50 ms] 
+Nuget.exe not found, 
+trying to download 
+or use cached 
+version.
+At line:1 char:16
++ ... tter clean; 
+flutter build 
+windows --debug -v > 
+debug_build_log.txt 
+2> ...
++                 ~~~
+~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~
+    + CategoryInfo   
+           : NotSpe  
+  cified: ([  +50    
+ ms] Nuge...cache    
+d version.:Strin    
+g) [], RemoteExc    
+eption
+    + FullyQualified 
+   ErrorId : Native  
+  CommandError
+ 
+[+16860 ms] Feeds used:
+[        ]   C:\Users\rudra\.nuget\packages\
+[        ]   https://api.nuget.org/v3/index.json
+[ +110 ms] Attempting to gather dependency information for package 'Microsoft.Windows.CppWinRT.2.0.210806.1' with respect to project 'C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\build\windows\x64\packages', targeting 'Any,Version=v0.0'
+[ +303 ms] Gathering dependency information took 287 ms
+[  +10 ms] Attempting to resolve dependencies for package 'Microsoft.Windows.CppWinRT.2.0.210806.1' with DependencyBehavior 'Lowest'
+[  +44 ms] Resolving dependency information took 0 ms
+[        ] Resolving actions to install package 'Microsoft.Windows.CppWinRT.2.0.210806.1'
+[   +1 ms] Resolved actions to install package 'Microsoft.Windows.CppWinRT.2.0.210806.1'
+[  +34 ms] Retrieving package 'Microsoft.Windows.CppWinRT 2.0.210806.1' from 'C:\Users\rudra\.nuget\packages\'.
+[  +88 ms] Adding package 'Microsoft.Windows.CppWinRT.2.0.210806.1' to folder 'C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\build\windows\x64\packages'
+[ +443 ms] Added package 'Microsoft.Windows.CppWinRT.2.0.210806.1' to folder 'C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\build\windows\x64\packages'
+[   +7 ms] Successfully installed 'Microsoft.Windows.CppWinRT 2.0.210806.1' to C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\build\windows\x64\packages
+[   +5 ms] Executing nuget actions took 557 ms
+[+1331 ms] -- Downloading/updating pdfium
+[  +91 ms] -- Selecting Windows SDK version 10.0.26100.0 to target Windows 10.0.26200.
+[+1126 ms] -- Configuring done (1.1s)
+[  +80 ms] -- Generating done (0.1s)
+[   +5 ms] -- Build files have been written to: C:/Users/rudra/OneDrive/Desktop/Projects/Glucopatch(1)/build/windows/x64/pdfium-download
+[ +466 ms] MSBuild version 17.14.23+b0019275e for .NET Framework
+[ +583 ms]   1>Checking Build System
+[ +366 ms]   Creating directories for 'pdfium-download'
+[ +118 ms]   Building Custom Rule C:/Users/rudra/OneDrive/Desktop/Projects/Glucopatch(1)/build/windows/x64/pdfium-download/CMakeLists.txt
+[  +69 ms]   Performing download step (download, verify and extract) for 'pdfium-download'
+[  +75 ms]   -- Downloading...
+[        ]      dst='C:/Users/rudra/OneDrive/Desktop/Projects/Glucopatch(1)/build/windows/x64/pdfium-download/pdfium-download-prefix/src/pdfium-win-x64.tgz'
+[        ]      timeout='none'
+[        ]      inactivity timeout='none'
+[        ]   -- Using src='https://github.com/bblanchon/pdfium-binaries/releases/download/chromium/5200/pdfium-win-x64.tgz'
+[ +916 ms]   -- [download 0% complete]
+[  +24 ms]   -- [download 1% complete]
+[  +88 ms]   -- [download 2% complete]
+[   +5 ms]   -- [download 3% complete]
+[  +90 ms]   -- [download 4% complete]
+[  +28 ms]   -- [download 5% complete]
+[  +13 ms]   -- [download 6% complete]
+[  +30 ms]   -- [download 7% complete]
+[  +25 ms]   -- [download 8% complete]
+[  +10 ms]   -- [download 9% complete]
+[  +54 ms]   -- [download 10% complete]
+[  +23 ms]   -- [download 11% complete]
+[  +16 ms]   -- [download 12% complete]
+[  +31 ms]   -- [download 13% complete]
+[  +22 ms]   -- [download 14% complete]
+[  +38 ms]   -- [download 15% complete]
+[   +2 ms]   -- [download 16% complete]
+[  +37 ms]   -- [download 17% complete]
+[  +46 ms]   -- [download 18% complete]
+[   +2 ms]   -- [download 19% complete]
+[  +31 ms]   -- [download 20% complete]
+[  +10 ms]   -- [download 21% complete]
+[  +37 ms]   -- [download 22% complete]
+[  +90 ms]   -- [download 23% complete]
+[        ]   -- [download 24% complete]
+[        ]   -- [download 25% complete]
+[        ]   -- [download 26% complete]
+[  +74 ms]   -- [download 27% complete]
+[  +40 ms]   -- [download 28% complete]
+[  +10 ms]   -- [download 29% complete]
+[  +36 ms]   -- [download 30% complete]
+[   +5 ms]   -- [download 31% complete]
+[ +177 ms]   -- [download 32% complete]
+[  +12 ms]   -- [download 33% complete]
+[        ]   -- [download 34% complete]
+[  +18 ms]   -- [download 35% complete]
+[  +40 ms]   -- [download 36% complete]
+[  +46 ms]   -- [download 37% complete]
+[  +39 ms]   -- [download 38% complete]
+[  +15 ms]   -- [download 39% complete]
+[  +20 ms]   -- [download 40% complete]
+[   +9 ms]   -- [download 41% complete]
+[   +4 ms]   -- [download 42% complete]
+[  +21 ms]   -- [download 43% complete]
+[   +4 ms]   -- [download 44% complete]
+[  +36 ms]   -- [download 45% complete]
+[   +1 ms]   -- [download 46% complete]
+[   +5 ms]   -- [download 47% complete]
+[  +15 ms]   -- [download 48% complete]
+[   +8 ms]   -- [download 49% complete]
+[  +15 ms]   -- [download 50% complete]
+[  +32 ms]   -- [download 51% complete]
+[   +5 ms]   -- [download 52% complete]
+[  +14 ms]   -- [download 53% complete]
+[   +5 ms]   -- [download 54% complete]
+[  +21 ms]   -- [download 55% complete]
+[   +3 ms]   -- [download 56% complete]
+[  +18 ms]   -- [download 57% complete]
+[  +32 ms]   -- [download 58% complete]
+[   +8 ms]   -- [download 59% complete]
+[  +13 ms]   -- [download 60% complete]
+[  +13 ms]   -- [download 61% complete]
+[   +8 ms]   -- [download 62% complete]
+[  +17 ms]   -- [download 63% complete]
+[  +19 ms]   -- [download 64% complete]
+[ +125 ms]   -- [download 65% complete]
+[        ]   -- [download 66% complete]
+[   +6 ms]   -- [download 67% complete]
+[   +3 ms]   -- [download 68% complete]
+[   +9 ms]   -- [download 69% complete]
+[  +65 ms]   -- [download 70% complete]
+[  +16 ms]   -- [download 71% complete]
+[   +8 ms]   -- [download 72% complete]
+[  +28 ms]   -- [download 73% complete]
+[   +3 ms]   -- [download 74% complete]
+[  +20 ms]   -- [download 75% complete]
+[  +21 ms]   -- [download 76% complete]
+[   +3 ms]   -- [download 77% complete]
+[  +25 ms]   -- [download 78% complete]
+[  +15 ms]   -- [download 79% complete]
+[        ]   -- [download 80% complete]
+[  +38 ms]   -- [download 81% complete]
+[   +6 ms]   -- [download 82% complete]
+[  +18 ms]   -- [download 83% complete]
+[  +11 ms]   -- [download 84% complete]
+[  +14 ms]   -- [download 85% complete]
+[  +17 ms]   -- [download 86% complete]
+[        ]   -- [download 87% complete]
+[  +36 ms]   -- [download 88% complete]
+[  +10 ms]   -- [download 89% complete]
+[   +5 ms]   -- [download 90% complete]
+[  +28 ms]   -- [download 91% complete]
+[        ]   -- [download 92% complete]
+[  +24 ms]   -- [download 93% complete]
+[  +36 ms]   -- [download 94% complete]
+[  +15 ms]   -- [download 95% complete]
+[   +6 ms]   -- [download 96% complete]
+[   +6 ms]   -- [download 97% complete]
+[  +27 ms]   -- [download 98% complete]
+[   +5 ms]   -- [download 99% complete]
+[        ]   -- [download 100% complete]
+[  +42 ms]   -- Downloading... done
+[ +170 ms]   -- extracting...
+[        ]        src='C:/Users/rudra/OneDrive/Desktop/Projects/Glucopatch(1)/build/windows/x64/pdfium-download/pdfium-download-prefix/src/pdfium-win-x64.tgz'
+[        ]        dst='C:/Users/rudra/OneDrive/Desktop/Projects/Glucopatch(1)/build/windows/x64/pdfium-src'
+[   +3 ms]   -- extracting... [tar xfz]
+[ +309 ms]   -- extracting... [analysis]
+[        ]   -- extracting... [rename]
+[   +9 ms]   -- extracting... [clean up]
+[        ]   -- extracting... done
+[  +79 ms]   No update step for 'pdfium-download'
+[ +110 ms]   No patch step for 'pdfium-download'
+[  +93 ms]   No configure step for 'pdfium-download'
+[ +102 ms]   No build step for 'pdfium-download'
+[ +168 ms]   No install step for 'pdfium-download'
+[ +137 ms]   No test step for 'pdfium-download'
+[ +130 ms]   Completed 'pdfium-download'
+[ +463 ms]   Building Custom Rule C:/Users/rudra/OneDrive/Desktop/Projects/Glucopatch(1)/build/windows/x64/pdfium-download/CMakeLists.txt
+[ +191 ms] -- Found PDFium: C:/Users/rudra/OneDrive/Desktop/Projects/Glucopatch(1)/build/windows/x64/pdfium-src/bin/pdfium.dll (found version "106.0.5200.0")
+[+4436 ms] -- rive_native setup output: [rive_native]   Starting Rive Native Setup...
+[        ] [rive_native]   Building rive_native with assumed project root in:
+[        ] [rive_native]   C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\
+[        ] [rive_native]   Using package:rive_native from C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\rive_native-0.1.2
+[        ] [rive_native]   Found Flutter app root at: C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)
+[        ] [rive_native]   rive_native libraries already present for windows. Not building/downloading libraries.
+[        ] [rive_native]   
+[        ] [rive_native]   To force a rebuild/download, run with `--clean`
+[  +14 ms] -- Configuring done (36.4s)
+[ +533 ms] -- Generating done (0.5s)
+[  +75 ms] -- Build files have been written to: C:/Users/rudra/OneDrive/Desktop/Projects/Glucopatch(1)/build/windows/x64
+[  +20 ms] executing: C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe --build C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\build\windows\x64 --config Debug --target INSTALL --verbose
+[ +231 ms] Change Dir: 'C:/Users/rudra/OneDrive/Desktop/Projects/Glucopatch(1)/build/windows/x64'
+[  +42 ms] Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/MSBuild/Current/Bin/amd64/MSBuild.exe" INSTALL.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+[ +175 ms] MSBuild version 17.14.23+b0019275e for .NET Framework
+[  +71 ms] Build started 12-02-2026 09:49:03.
+[ +272 ms] Project "C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\build\windows\x64\INSTALL.vcxproj" on node 1 (default targets).
+[        ] Project "C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\build\windows\x64\INSTALL.vcxproj" (1) is building "C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\build\windows\x64\ZERO_CHECK.vcxproj" (2) on node 1 (default targets).
+[        ] PrepareForBuild:
+[        ]   Creating directory "x64\Debug\ZERO_CHECK\".
+[  +11 ms]   Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+[        ]   Creating directory "x64\Debug\ZERO_CHECK\ZERO_CHECK.tlog\".
+[   +4 ms] InitializeBuildStatus:
+[        ]   Creating "x64\Debug\ZERO_CHECK\ZERO_CHECK.tlog\unsuccessfulbuild" because "AlwaysCreate" was specified.
+[        ]   Touching "x64\Debug\ZERO_CHECK\ZERO_CHECK.tlog\unsuccessfulbuild".
+[ +158 ms] CustomBuild:
+[        ]   1>Checking Build System
+[ +183 ms] FinalizeBuildStatus:
+[        ]   Deleting file "x64\Debug\ZERO_CHECK\ZERO_CHECK.tlog\unsuccessfulbuild".
+[        ]   Touching "x64\Debug\ZERO_CHECK\ZERO_CHECK.tlog\ZERO_CHECK.lastbuildstate".
+[   +1 ms] Done Building Project "C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\build\windows\x64\ZERO_CHECK.vcxproj" (default targets).
+[ +152 ms] Project "C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\build\windows\x64\INSTALL.vcxproj" (1) is building "C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\build\windows\x64\ALL_BUILD.vcxproj" (3) on node 1 (default targets).
+[        ] Project "C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\build\windows\x64\ALL_BUILD.vcxproj" (3) is building "C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\build\windows\x64\plugins\file_selector_windows\file_selector_windows_plugin.vcxproj" (4) on node 1 (default targets).
+[        ] Project "C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\build\windows\x64\plugins\file_selector_windows\file_selector_windows_plugin.vcxproj" (4) is building "C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\build\windows\x64\flutter\flutter_assemble.vcxproj" (5) on node 1 (default targets).
+[        ] PrepareForBuild:
+[        ]   Creating directory "x64\Debug\flutter_assemble\".
+[   +4 ms]   Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+[        ]   Creating directory "x64\Debug\flutter_assemble\flutter_assemble.tlog\".
+[   +5 ms] InitializeBuildStatus:
+[        ]   Creating "x64\Debug\flutter_assemble\flutter_assemble.tlog\unsuccessfulbuild" because "AlwaysCreate" was specified.
+[        ]   Touching "x64\Debug\flutter_assemble\flutter_assemble.tlog\unsuccessfulbuild".
+[   +3 ms] ComputeCustomBuildOutput:
+[        ]   Creating directory "C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\windows\flutter\ephemeral\cpp_client_wrapper\".
+[   +2 ms] CustomBuild:
+[        ]   "The build of 'C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\build\windows\x64\CMakeFiles\7c41340a162aa73caba0974289309d46\flutter_assemble.rule' depends on 'C:\USERS\RUDRA\ONEDRIVE\DESKTOP\PROJECTS\GLUCOPATCH(1)\WINDOWS\FLUTTER\EPHEMERAL\FLUTTER_WINDOWS.DLL' which is produced by the build of 'C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\build\windows\x64\CMakeFiles\8f42ae74435710a774a1f3f7f428c348\flutter_windows.dll.rule'. The items cannot be built in parallel."
+[ +153 ms]   Generating C:/Users/rudra/OneDrive/Desktop/Projects/Glucopatch(1)/windows/flutter/ephemeral/flutter_windows.dll, C:/Users/rudra/OneDrive/Desktop/Projects/Glucopatch(1)/windows/flutter/ephemeral/flutter_export.h, C:/Users/rudra/OneDrive/Desktop/Projects/Glucopatch(1)/windows/flutter/ephemeral/flutter_windows.h, C:/Users/rudra/OneDrive/Desktop/Projects/Glucopatch(1)/windows/flutter/ephemeral/flutter_messenger.h, C:/Users/rudra/OneDrive/Desktop/Projects/Glucopatch(1)/windows/flutter/ephemeral/flutter_plugin_registrar.h, C:/Users/rudra/OneDrive/Desktop/Projects/Glucopatch(1)/windows/flutter/ephemeral/flutter_texture_registrar.h, C:/Users/rudra/OneDrive/Desktop/Projects/Glucopatch(1)/windows/flutter/ephemeral/cpp_client_wrapper/core_implementations.cc, C:/Users/rudra/OneDrive/Desktop/Projects/Glucopatch(1)/windows/flutter/ephemeral/cpp_client_wrapper/standard_codec.cc, C:/Users/rudra/OneDrive/Desktop/Projects/Glucopatch(1)/windows/flutter/ephemeral/cpp_client_wrapper/plugin_registrar.cc, C:/Users/rudra/OneDrive/Desktop/Projects/Glucopatch(1)/windows/flutter/ephemeral/cpp_client_wrapper/flutter_engine.cc, C:/Users/rudra/OneDrive/Desktop/Projects/Glucopatch(1)/windows/flutter/ephemeral/cpp_client_wrapper/flutter_view_controller.cc, _phony_
+[+3053 ms]   [ +896 ms] Unable to locate an Android SDK.
+[   +4 ms]   [  +24 ms] Artifact Instance of 'MaterialFonts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'GradleWrapper' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'AndroidGenSnapshotArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'AndroidInternalBuildArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'IOSEngineArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'FlutterWebSdk' is not required, skipping update.
+[   +1 ms]   [   +1 ms] Artifact Instance of 'LegacyCanvasKitRemover' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'FlutterSdk' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'WindowsEngineArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'MacOSEngineArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'LinuxEngineArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'LinuxFuchsiaSDKArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'MacOSFuchsiaSDKArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'FlutterRunnerSDKArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'FlutterRunnerDebugSymbols' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'FontSubsetArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'PubDependencies' is not required, skipping update.
+[  +23 ms]   [  +25 ms] Artifact Instance of 'AndroidGenSnapshotArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'AndroidInternalBuildArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'IOSEngineArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'FlutterWebSdk' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'FlutterEngineStamp' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'LegacyCanvasKitRemover' is not required, skipping update.
+[   +4 ms]   [   +5 ms] Artifact Instance of 'WindowsEngineArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'MacOSEngineArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'LinuxEngineArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'LinuxFuchsiaSDKArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'MacOSFuchsiaSDKArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'FlutterRunnerSDKArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'FlutterRunnerDebugSymbols' is not required, skipping update.
+[  +95 ms]   [  +95 ms] Artifact Instance of 'MaterialFonts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'GradleWrapper' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'AndroidGenSnapshotArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'AndroidInternalBuildArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'IOSEngineArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'FlutterWebSdk' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'FlutterEngineStamp' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'LegacyCanvasKitRemover' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'FlutterSdk' is not required, skipping update.
+[   +3 ms]   [   +4 ms] Artifact Instance of 'MacOSEngineArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'LinuxEngineArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'LinuxFuchsiaSDKArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'MacOSFuchsiaSDKArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'FlutterRunnerSDKArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'FlutterRunnerDebugSymbols' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'FontSubsetArtifacts' is not required, skipping update.
+[        ]   [        ] Artifact Instance of 'PubDependencies' is not required, skipping update.
+[  +76 ms]   [  +76 ms] Initializing file store
+[  +60 ms]   [  +61 ms] dart_build: Starting due to {}
+[   +2 ms]   [   +3 ms] Skipping target: gen_localizations
+[   +5 ms]   [   +5 ms] gen_dart_plugin_registrant: Starting due to {InvalidatedReasonKind.inputChanged: The following inputs have updated contents: C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\.dart_tool\package_config.json}
+[   +7 ms]   [   +7 ms] unpack_windows: Starting due to {}
+[+1053 ms]   [+1053 ms] unpack_windows: Complete
+[+6220 ms]   [+6219 ms] Found plugin vibration at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\vibration-3.1.6\
+[  +10 ms]   [  +11 ms] Found plugin device_info_plus at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\device_info_plus-12.3.0\
+[  +59 ms]   [  +59 ms] executing: C:\Program Files (x86)\Microsoft Visual Studio\Installer\vswhere.exe -format json -products * -utf8 -latest -version 16 -requires Microsoft.VisualStudio.Workload.NativeDesktop Microsoft.VisualStudio.Component.VC.Tools.x86.x64 Microsoft.VisualStudio.Component.VC.CMake.Project
+[  +98 ms]   [  +97 ms] Exit code 0 from: C:\Program Files (x86)\Microsoft Visual Studio\Installer\vswhere.exe -format json -products * -utf8 -latest -version 16 -requires Microsoft.VisualStudio.Workload.NativeDesktop Microsoft.VisualStudio.Component.VC.Tools.x86.x64 Microsoft.VisualStudio.Component.VC.CMake.Project
+[        ]   [        ] []
+[        ]   [        ] executing: C:\Program Files (x86)\Microsoft Visual Studio\Installer\vswhere.exe -format json -products * -utf8 -latest -version 16 -requires Microsoft.VisualStudio.Workload.VCTools Microsoft.VisualStudio.Component.VC.Tools.x86.x64 Microsoft.VisualStudio.Component.VC.CMake.Project
+[ +100 ms]   [ +100 ms] Exit code 0 from: C:\Program Files (x86)\Microsoft Visual Studio\Installer\vswhere.exe -format json -products * -utf8 -latest -version 16 -requires Microsoft.VisualStudio.Workload.VCTools Microsoft.VisualStudio.Component.VC.Tools.x86.x64 Microsoft.VisualStudio.Component.VC.CMake.Project
+[        ]   [        ] [
+[        ]                {
+[        ]                  "instanceId": "7873373f",
+[        ]                  "installDate": "2025-11-20T14:08:56Z",
+[        ]                  "installationName": "VisualStudio/17.14.21+36717.8.-november.2025-",
+[        ]                  "installationPath": "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools",
+[        ]                  "installationVersion": "17.14.36717.8",
+[        ]                  "productId": "Microsoft.VisualStudio.Product.BuildTools",
+[        ]                  "productPath": "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\Common7\\Tools\\LaunchDevCmd.bat",
+[        ]                  "state": 4294967295,
+[        ]                  "isComplete": true,
+[        ]                  "isLaunchable": true,
+[        ]                  "isPrerelease": false,
+[        ]                  "isRebootRequired": false,
+[        ]                  "displayName": "Visual Studio Build Tools 2022",
+[        ]                  "description": "The Visual Studio Build Tools allows you to build native and managed MSBuild-based applications without requiring the Visual Studio IDE. There are options to install the Visual C++ compilers and libraries, MFC, ATL, and C++/CLI support.",
+[        ]                  "channelId": "VisualStudio.17.Release",
+[        ]                  "channelUri": "https://aka.ms/vs/17/release/channel",
+[        ]                  "enginePath": "C:\\Program Files (x86)\\Microsoft Visual Studio\\Installer\\resources\\app\\ServiceHub\\Services\\Microsoft.VisualStudio.Setup.Service",
+[        ]                  "installedChannelId": "VisualStudio.17.Release",
+[        ]                  "installedChannelUri": "https://aka.ms/vs/17/release/channel",
+[        ]                  "releaseNotes": "https://docs.microsoft.com/en-us/visualstudio/releases/2022/release-notes-v17.14#17.14.21",
+[        ]                  "resolvedInstallationPath": "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools",
+[        ]                  "thirdPartyNotices": "https://go.microsoft.com/fwlink/?LinkId=661288",
+[        ]                  "updateDate": "2025-11-20T14:08:56.0941481Z",
+[        ]                  "catalog": {
+[        ]                    "buildBranch": "d17.14",
+[        ]                    "buildVersion": "17.14.36717.8",
+[        ]                    "id": "VisualStudio/17.14.21+36717.8.-november.2025-",
+[        ]                    "localBuild": "build-lab",
+[        ]                    "manifestName": "VisualStudio",
+[        ]                    "manifestType": "installer",
+[        ]                    "productDisplayVersion": "17.14.21 (November 2025)",
+[        ]                    "productLine": "Dev17",
+[        ]                    "productLineVersion": "2022",
+[        ]                    "productMilestone": "RTW",
+[        ]                    "productMilestoneIsPreRelease": "False",
+[        ]                    "productName": "Visual Studio",
+[        ]                    "productPatchVersion": "21",
+[        ]                    "productPreReleaseMilestoneSuffix": "1.0",
+[        ]                    "productReleaseNameSuffix": "(November 2025)",
+[        ]                    "productSemanticVersion": "17.14.21+36717.8.-november.2025-",
+[        ]                    "requiredEngineVersion": "3.14.2086.54749"
+[        ]                  },
+[        ]                  "properties": {
+[        ]                    "campaignId": "",
+[        ]                    "channelManifestId": "VisualStudio.17.Release/17.14.21+36717.8.-november.2025-",
+[        ]                    "includeRecommended": "0",
+[        ]                    "nickname": "",
+[        ]                    "setupEngineFilePath": "C:\\Program Files (x86)\\Microsoft Visual Studio\\Installer\\setup.exe"
+[        ]                  }
+[        ]                }
+[        ]              ]
+[        ]   [  +10 ms] Building native assets for windows_x64.
+[  +55 ms]   [  +55 ms] Found plugin sqflite at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\sqflite-2.4.2\
+[  +11 ms]   [  +10 ms] Found plugin sqflite_darwin at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\sqflite_darwin-2.4.2\
+[   +6 ms]   [   +6 ms] Found plugin sqflite_android at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\sqflite_android-2.4.2+2\
+[   +8 ms]   [   +8 ms] Found plugin shared_preferences at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\shared_preferences-2.5.4\
+[  +52 ms]   [  +52 ms] Found plugin shared_preferences_windows at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\shared_preferences_windows-2.4.1\
+[   +9 ms]   [   +9 ms] Found plugin path_provider_windows at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_windows-2.3.0\
+[  +13 ms]   [  +13 ms] Found plugin shared_preferences_web at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\shared_preferences_web-2.4.3\
+[   +6 ms]   [   +6 ms] Found plugin shared_preferences_linux at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\shared_preferences_linux-2.4.1\
+[   +5 ms]   [   +6 ms] Running `C:\flutter\bin\cache\dart-sdk\bin\dart compile kernel --packages=C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\.dart_tool\package_config.json --output=C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\.dart_tool\hooks_runner\objective_c\196c15e30ae6ce634b90d6333d8b9ce6\hook.dill --depfile=C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\.dart_tool\hooks_runner\objective_c\196c15e30ae6ce634b90d6333d8b9ce6\hook.dill.d C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\objective_c-9.3.0\hook\build.dart`.
+[  +18 ms]   [  +18 ms] Found plugin path_provider_linux at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_linux-2.2.1\
+[   +4 ms]   [   +5 ms] Found plugin shared_preferences_foundation at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\shared_preferences_foundation-2.5.6\
+[   +2 ms]   [   +2 ms] Found plugin shared_preferences_android at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\shared_preferences_android-2.4.20\
+[   +3 ms]   [   +2 ms] Found plugin share_plus at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\share_plus-12.0.1\
+[   +2 ms]   [   +2 ms] Found plugin url_launcher_windows at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\url_launcher_windows-3.1.5\
+[   +3 ms]   [   +3 ms] Found plugin url_launcher_web at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\url_launcher_web-2.4.2\
+[   +1 ms]   [   +1 ms] Found plugin url_launcher_linux at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\url_launcher_linux-3.2.2\
+[   +3 ms]   [   +3 ms] Found plugin path_provider at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider-2.1.5\
+[   +1 ms]   [   +1 ms] Found plugin path_provider_foundation at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_foundation-2.6.0\
+[   +2 ms]   [   +2 ms] Found plugin path_provider_android at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_android-2.2.22\
+[   +5 ms]   [   +5 ms] Found plugin rive_native at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\rive_native-0.1.2\
+[   +7 ms]   [   +7 ms] Found plugin printing at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\printing-5.14.2\
+[  +12 ms]   [  +12 ms] Found plugin permission_handler at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\permission_handler-12.0.1\
+[   +1 ms]   [   +1 ms] Found plugin permission_handler_windows at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\permission_handler_windows-0.2.1\
+[   +2 ms]   [   +2 ms] Found plugin permission_handler_html at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\permission_handler_html-0.1.3+5\
+[   +1 ms]   [   +1 ms] Found plugin permission_handler_apple at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\permission_handler_apple-9.4.7\
+[   +1 ms]   [   +1 ms] Found plugin permission_handler_android at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\permission_handler_android-13.0.1\
+[   +4 ms]   [   +4 ms] Found plugin integration_test at C:\flutter\packages\integration_test\
+[   +6 ms]   [   +6 ms] Found plugin image_picker at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker-1.2.1\
+[   +1 ms]   [   +1 ms] Found plugin image_picker_windows at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_windows-0.2.2\
+[   +2 ms]   [   +2 ms] Found plugin file_selector_windows at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\file_selector_windows-0.9.3+5\
+[   +3 ms]   [   +3 ms] Found plugin image_picker_macos at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_macos-0.2.2+1\
+[   +2 ms]   [   +2 ms] Found plugin file_selector_macos at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\file_selector_macos-0.9.5\
+[   +1 ms]   [   +2 ms] Found plugin image_picker_linux at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_linux-0.2.2\
+[   +1 ms]   [   +1 ms] Found plugin file_selector_linux at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\file_selector_linux-0.9.4\
+[   +1 ms]   [   +1 ms] Found plugin image_picker_ios at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_ios-0.8.13+6\
+[   +1 ms]   [   +1 ms] Found plugin image_picker_for_web at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_for_web-3.1.1\
+[   +1 ms]   [   +1 ms] Found plugin image_picker_android at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_android-0.8.13+13\
+[   +1 ms]   [   +1 ms] Found plugin flutter_plugin_android_lifecycle at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\flutter_plugin_android_lifecycle-2.0.33\
+[  +35 ms]   [  +35 ms] Found plugin flutter_blue_plus at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\flutter_blue_plus-2.1.0\
+[   +1 ms]   [   +1 ms] Found plugin flutter_blue_plus_winrt at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\flutter_blue_plus_winrt-0.0.18\
+[   +2 ms]   [   +2 ms] Found plugin flutter_blue_plus_web at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\flutter_blue_plus_web-8.1.0\
+[   +2 ms]   [   +2 ms] Found plugin flutter_blue_plus_linux at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\flutter_blue_plus_linux-8.1.0\
+[   +6 ms]   [   +6 ms] Found plugin flutter_blue_plus_darwin at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\flutter_blue_plus_darwin-8.1.0\
+[   +1 ms]   [   +1 ms] Found plugin flutter_blue_plus_android at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\flutter_blue_plus_android-8.1.0\
+[   +6 ms]   [   +6 ms] Found plugin file_picker at C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\file_picker-10.3.10\
+[  +33 ms]   [  +32 ms] gen_dart_plugin_registrant: Complete
+[  +44 ms]   [  +43 ms] kernel_snapshot_program: Starting due to {}
+[  +26 ms]   [  +25 ms] C:\flutter\bin\cache\dart-sdk\bin\dartaotruntime.exe C:\flutter\bin\cache\dart-sdk\bin\snapshots\frontend_server_aot.dart.snapshot --sdk-root C:\flutter\bin\cache\artifacts\engine\common\flutter_patched_sdk/ --target=flutter --no-print-incremental-dependencies -DFLUTTER_VERSION=3.38.9 -DFLUTTER_CHANNEL=stable -DFLUTTER_GIT_URL=https://github.com/flutter/flutter.git -DFLUTTER_FRAMEWORK_REVISION=67323de285 -DFLUTTER_ENGINE_REVISION=587c18f873 -DFLUTTER_DART_VERSION=3.10.8 -Ddart.vm.profile=false -Ddart.vm.product=false --enable-asserts --track-widget-creation --packages C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\.dart_tool\package_config.json --output-dill C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\.dart_tool\flutter_build\af8f75675e95de4aa9688c8ba4a35b7c\app.dill --depfile C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\.dart_tool\flutter_build\af8f75675e95de4aa9688c8ba4a35b7c\kernel_snapshot_program.d --incremental --initialize-from-dill C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\.dart_tool\flutter_build\af8f75675e95de4aa9688c8ba4a35b7c\app.dill --source file:///C:/Users/rudra/OneDrive/Desktop/Projects/Glucopatch(1)/.dart_tool/flutter_build/dart_plugin_registrant.dart --source package:flutter/src/dart_plugin_registrant.dart -Dflutter.dart_plugin_registrant=file:///C:/Users/rudra/OneDrive/Desktop/Projects/Glucopatch(1)/.dart_tool/flutter_build/dart_plugin_registrant.dart --verbosity=error package:glucopatch/main.dart
+[+1343 ms]   [+1344 ms] input.json contents:
+[        ]              {
+[        ]                "assets": {},
+[        ]                "config": {
+[        ]                  "build_asset_types": [
+[        ]                    "code_assets/code"
+[        ]                  ],
+[        ]                  "extensions": {
+[        ]                    "code_assets": {
+[        ]                      "c_compiler": {
+[        ]                        "ar": "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\lib.exe",
+[        ]                        "cc": "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe",
+[        ]                        "ld": "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\link.exe",
+[        ]                        "windows": {
+[        ]                          "developer_command_prompt": {
+[        ]                            "arguments": [],
+[        ]                            "script": "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Auxiliary\\Build\\vcvars64.bat"
+[        ]                          }
+[        ]                        }
+[        ]                      },
+[        ]                      "link_mode_preference": "dynamic",
+[        ]                      "target_architecture": "x64",
+[        ]                      "target_os": "windows"
+[        ]                    }
+[        ]                  },
+[        ]                  "linking_enabled": false
+[        ]                },
+[        ]                "out_dir_shared": "C:\\Users\\rudra\\OneDrive\\Desktop\\Projects\\Glucopatch(1)\\.dart_tool\\hooks_runner\\shared\\objective_c\\build\\",
+[        ]                "out_file": "C:\\Users\\rudra\\OneDrive\\Desktop\\Projects\\Glucopatch(1)\\.dart_tool\\hooks_runner\\objective_c\\196c15e30ae6ce634b90d6333d8b9ce6\\output.json",
+[        ]                "package_name": "objective_c",
+[        ]                "package_root": "C:\\Users\\rudra\\AppData\\Local\\Pub\\Cache\\hosted\\pub.dev\\objective_c-9.3.0\\",
+[        ]                "user_defines": {}
+[        ]              }
+[   +4 ms]   [   +7 ms] Running `(cd C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\objective_c-9.3.0\; PATH=C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\HostX64\x64;C:\Program Files (x86)\Windows Kits\10\bin\10.0.26100.0\x64;;C:\Program Files (x86)\Windows Kits\10\bin\10.0.26100.0\x86;;C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\tools;C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\ide;C:\Program Files (x86)\HTML Help Workshop;;C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\MSBuild\Current\Bin\amd64;C:\WINDOWS\Microsoft.NET\Framework64\v4.0.30319\;C:\WINDOWS\Microsoft.NET\Framework\v4.0.30319\;C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\MSBuild\Current\Bin;C:\WINDOWS\Microsoft.NET\Framework\v4.0.30319\;;C:\flutter\bin\;C:\Python314\Scripts\;C:\Python314\;C:\ProgramData\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files (x86)\Microsoft SQL Server\160\DTS\Binn\;B:\Nodejs\;C:\ProgramData\chocolatey\bin;B:\Git\cmd;D:\cursor\resources\app\bin;C:\Users\rudra\AppData\Local\Programs\Python\Python312\Scripts\;C:\Users\rudra\AppData\Local\Programs\Python\Python312\;C:\Users\rudra\AppData\Local\Programs\Python\Launcher\;C:\Users\rudra\AppData\Local\Microsoft\WindowsApps;B:\Microsoft VS Code\bin;C:\Users\rudra\AppData\Roaming\npm;B:\Kiro\bin;C:\flutter\bin;D:\Antigravity\bin; PROGRAMDATA=C:\ProgramData SYSTEMDRIVE=C: SYSTEMROOT=C:\WINDOWS TEMP=C:\Users\rudra\AppData\Local\Temp TMP=C:\Users\rudra\AppData\Local\Temp USERPROFILE=C:\Users\rudra WINDIR=C:\WINDOWS C:\flutter\bin\cache\dart-sdk\bin\dart --packages=C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\.dart_tool\package_config.json C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\.dart_tool\hooks_runner\objective_c\196c15e30ae6ce634b90d6333d8b9ce6\hook.dill --config=C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\.dart_tool\hooks_runner\objective_c\196c15e30ae6ce634b90d6333d8b9ce6\input.json )`.
+[ +333 ms]   [ +333 ms] output.json contents:
+[        ]              {
+[        ]                "assets_for_linking": {},
+[        ]                "status": "success",
+[        ]                "timestamp": "2026-02-12 09:49:17.000"
+[        ]              }
+[  +88 ms]   [  +89 ms] Running `C:\flutter\bin\cache\dart-sdk\bin\dart compile kernel --packages=C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\.dart_tool\package_config.json --output=C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\.dart_tool\hooks_runner\sqlite3\196c15e30ae6ce634b90d6333d8b9ce6\hook.dill --depfile=C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\.dart_tool\hooks_runner\sqlite3\196c15e30ae6ce634b90d6333d8b9ce6\hook.dill.d C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\sqlite3-3.1.4\hook\build.dart`.
+[+2760 ms]   [+2759 ms] input.json contents:
+[        ]              {
+[        ]                "assets": {},
+[        ]                "config": {
+[        ]                  "build_asset_types": [
+[        ]                    "code_assets/code"
+[        ]                  ],
+[        ]                  "extensions": {
+[        ]                    "code_assets": {
+[        ]                      "c_compiler": {
+[        ]                        "ar": "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\lib.exe",
+[        ]                        "cc": "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe",
+[        ]                        "ld": "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\link.exe",
+[        ]                        "windows": {
+[        ]                          "developer_command_prompt": {
+[        ]                            "arguments": [],
+[        ]                            "script": "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Auxiliary\\Build\\vcvars64.bat"
+[        ]                          }
+[        ]                        }
+[        ]                      },
+[        ]                      "link_mode_preference": "dynamic",
+[        ]                      "target_architecture": "x64",
+[        ]                      "target_os": "windows"
+[        ]                    }
+[        ]                  },
+[        ]                  "linking_enabled": false
+[        ]                },
+[        ]                "out_dir_shared": "C:\\Users\\rudra\\OneDrive\\Desktop\\Projects\\Glucopatch(1)\\.dart_tool\\hooks_runner\\shared\\sqlite3\\build\\",
+[        ]                "out_file": "C:\\Users\\rudra\\OneDrive\\Desktop\\Projects\\Glucopatch(1)\\.dart_tool\\hooks_runner\\sqlite3\\196c15e30ae6ce634b90d6333d8b9ce6\\output.json",
+[        ]                "package_name": "sqlite3",
+[        ]                "package_root": "C:\\Users\\rudra\\AppData\\Local\\Pub\\Cache\\hosted\\pub.dev\\sqlite3-3.1.4\\",
+[        ]                "user_defines": {}
+[        ]              }
+[   +1 ms]   [   +6 ms] Running `(cd C:\Users\rudra\AppData\Local\Pub\Cache\hosted\pub.dev\sqlite3-3.1.4\; PATH=C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\HostX64\x64;C:\Program Files (x86)\Windows Kits\10\bin\10.0.26100.0\x64;;C:\Program Files (x86)\Windows Kits\10\bin\10.0.26100.0\x86;;C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\tools;C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\ide;C:\Program Files (x86)\HTML Help Workshop;;C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\MSBuild\Current\Bin\amd64;C:\WINDOWS\Microsoft.NET\Framework64\v4.0.30319\;C:\WINDOWS\Microsoft.NET\Framework\v4.0.30319\;C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\MSBuild\Current\Bin;C:\WINDOWS\Microsoft.NET\Framework\v4.0.30319\;;C:\flutter\bin\;C:\Python314\Scripts\;C:\Python314\;C:\ProgramData\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files (x86)\Microsoft SQL Server\160\DTS\Binn\;B:\Nodejs\;C:\ProgramData\chocolatey\bin;B:\Git\cmd;D:\cursor\resources\app\bin;C:\Users\rudra\AppData\Local\Programs\Python\Python312\Scripts\;C:\Users\rudra\AppData\Local\Programs\Python\Python312\;C:\Users\rudra\AppData\Local\Programs\Python\Launcher\;C:\Users\rudra\AppData\Local\Microsoft\WindowsApps;B:\Microsoft VS Code\bin;C:\Users\rudra\AppData\Roaming\npm;B:\Kiro\bin;C:\flutter\bin;D:\Antigravity\bin; PROGRAMDATA=C:\ProgramData SYSTEMDRIVE=C: SYSTEMROOT=C:\WINDOWS TEMP=C:\Users\rudra\AppData\Local\Temp TMP=C:\Users\rudra\AppData\Local\Temp USERPROFILE=C:\Users\rudra WINDIR=C:\WINDOWS C:\flutter\bin\cache\dart-sdk\bin\dart --packages=C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\.dart_tool\package_config.json C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\.dart_tool\hooks_runner\sqlite3\196c15e30ae6ce634b90d6333d8b9ce6\hook.dill --config=C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\.dart_tool\hooks_runner\sqlite3\196c15e30ae6ce634b90d6333d8b9ce6\input.json )`.
+[+2770 ms]   [+2770 ms] output.json contents:
+[        ]              {
+[        ]                "assets": [
+[        ]                  {
+[        ]                    "encoding": {
+[        ]                      "file": "C:\\Users\\rudra\\OneDrive\\Desktop\\Projects\\Glucopatch(1)\\.dart_tool\\hooks_runner\\shared\\sqlite3\\build\\download-1e49d6d9\\sqlite3.x64.windows.dll",
+[        ]                      "id": "package:sqlite3/src/ffi/libsqlite3.g.dart",
+[        ]                      "link_mode": {
+[        ]                        "type": "dynamic_loading_bundle"
+[        ]                      }
+[        ]                    },
+[        ]                    "type": "code_assets/code"
+[        ]                  }
+[        ]                ],
+[        ]                "assets_for_linking": {},
+[        ]                "status": "success",
+[        ]                "timestamp": "2026-02-12 09:49:20.000"
+[        ]              }
+[  +20 ms]   [  +24 ms] Note: You are using the dart build hooks feature which is currently in preview. Please see https://dart.dev/interop/c-interop#native-assets for more details.
+[        ]   [        ] Building native assets for windows_x64 done.
+[  +10 ms]   [  +10 ms] dart_build: Complete
+[  +76 ms]   [  +76 ms] install_code_assets: Starting due to {}
+[  +10 ms]   [  +10 ms] Copying native assets to C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\build\native_assets\windows\.
+[   +7 ms]   [   +7 ms] Copying native assets done.
+[        ]   [        ] Writing native assets json to file:///C:/Users/rudra/OneDrive/Desktop/Projects/Glucopatch(1)/.dart_tool/flutter_build/af8f75675e95de4aa9688c8ba4a35b7c/native_assets.json.
+[   +9 ms]   [   +9 ms] Writing C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\.dart_tool\flutter_build\af8f75675e95de4aa9688c8ba4a35b7c\native_assets.json done.
+[   +3 ms]   [   +3 ms] install_code_assets: Complete
+[+13753 ms]   [+13753 ms] kernel_snapshot_program: Complete
+[+3018 ms]   [+3017 ms] debug_bundle_windows-x64_assets: Starting due to {}
+[+2696 ms]   [+2696 ms] shaderc command: [C:\flutter\bin\cache\artifacts\engine\windows-x64\impellerc.exe, --sksl, --runtime-stage-gles, --runtime-stage-gles3, --runtime-stage-vulkan, --iplr, --sl=C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\build\flutter_assets\shaders/ink_sparkle.frag, --spirv=C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\build\flutter_assets\shaders/ink_sparkle.frag.spirv, --input=C:\flutter\packages\flutter\lib\src\material\shaders\ink_sparkle.frag, --input-type=frag, --include=C:\flutter\packages\flutter\lib\src\material\shaders, --include=C:\flutter\bin\cache\artifacts\engine\windows-x64\shader_lib]
+[   +3 ms]   [   +2 ms] shaderc command: [C:\flutter\bin\cache\artifacts\engine\windows-x64\impellerc.exe, --sksl, --runtime-stage-gles, --runtime-stage-gles3, --runtime-stage-vulkan, --iplr, --sl=C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\build\flutter_assets\shaders/stretch_effect.frag, --spirv=C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\build\flutter_assets\shaders/stretch_effect.frag.spirv, --input=C:\flutter\packages\flutter\lib\src\material\shaders\stretch_effect.frag, --input-type=frag, --include=C:\flutter\packages\flutter\lib\src\material\shaders, --include=C:\flutter\bin\cache\artifacts\engine\windows-x64\shader_lib]
+[+1612 ms]   [+1612 ms] debug_bundle_windows-x64_assets: Complete
+[+2340 ms]   [+2340 ms] Persisting file store
+[  +35 ms]   [  +35 ms] Done persisting file store
+[  +92 ms]   [  +92 ms] build succeeded.
+[   +2 ms]   [   +2 ms] "flutter assemble" took 39,281ms.
+[ +107 ms]   [ +107 ms] Running 1 shutdown hook
+[   +1 ms]   [   +1 ms] Shutdown hooks complete
+[ +263 ms]   [ +262 ms] exiting with code 0
+[ +268 ms]   Building Custom Rule C:/Users/rudra/OneDrive/Desktop/Projects/Glucopatch(1)/windows/flutter/CMakeLists.txt
+[ +109 ms] FinalizeBuildStatus:
+[        ]   Deleting file "x64\Debug\flutter_assemble\flutter_assemble.tlog\unsuccessfulbuild".
+[        ]   Touching "x64\Debug\flutter_assemble\flutter_assemble.tlog\flutter_assemble.lastbuildstate".
+[   +1 ms] Done Building Project "C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\build\windows\x64\flutter\flutter_assemble.vcxproj" (default targets).
+[  +51 ms] Project "C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\build\windows\x64\plugins\file_selector_windows\file_selector_windows_plugin.vcxproj" (4) is building "C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\build\windows\x64\flutter\flutter_wrapper_plugin.vcxproj" (6) on node 1 (default targets).
+[        ] PrepareForBuild:
+[        ]   Creating directory "flutter_wrapper_plugin.dir\Debug\".
+[   +2 ms]   Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+[        ]   Creating directory "C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\build\windows\x64\flutter\Debug\".
+[        ]   Creating directory "flutter_wrapper_plugin.dir\Debug\flutter_.37E6F4C7.tlog\".
+[   +5 ms] InitializeBuildStatus:
+[        ]   Creating "flutter_wrapper_plugin.dir\Debug\flutter_.37E6F4C7.tlog\unsuccessfulbuild" because "AlwaysCreate" was specified.
+[        ]   Touching "flutter_wrapper_plugin.dir\Debug\flutter_.37E6F4C7.tlog\unsuccessfulbuild".
+[ +110 ms] CustomBuild:
+[        ]   Building Custom Rule C:/Users/rudra/OneDrive/Desktop/Projects/Glucopatch(1)/windows/flutter/CMakeLists.txt
+[ +252 ms] ClCompile:
+[        ]   C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\HostX64\x64\CL.exe /c /I"C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\windows\flutter\ephemeral\cpp_client_wrapper\include" /I"C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\windows\flutter\ephemeral" /Zi /nologo /W4 /WX /diagnostics:column /Od /Ob0 /D _UNICODE /D UNICODE /D WIN32 /D _WINDOWS /D _HAS_EXCEPTIONS=0 /D _DEBUG /D UNICODE /D _UNICODE /D "CMAKE_INTDIR=\"Debug\"" /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /std:c++17 /Fo"flutter_wrapper_plugin.dir\Debug\\" /Fd"C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\build\windows\x64\flutter\Debug\flutter_wrapper_plugin.pdb" /external:W4 /Gd /TP /wd4100 /errorReport:queue "C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\windows\flutter\ephemeral\cpp_client_wrapper\core_implementations.cc" "C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\windows\flutter\ephemeral\cpp_client_wrapper\standard_codec.cc" "C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\windows\flutter\ephemeral\cpp_client_wrapper\plugin_registrar.cc"
+[ +174 ms]   core_implementations.cc
+[+2164 ms]   standard_codec.cc
+[+2162 ms]   plugin_registrar.cc
+[+1102 ms]   Generating Code...
+[ +438 ms] Lib:
+[        ]   C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\HostX64\x64\Lib.exe /OUT:"C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\build\windows\x64\flutter\Debug\flutter_wrapper_plugin.lib" /NOLOGO /MACHINE:X64  /machine:x64 flutter_wrapper_plugin.dir\Debug\core_implementations.obj
+[        ]   flutter_wrapper_plugin.dir\Debug\standard_codec.obj
+[        ]   flutter_wrapper_plugin.dir\Debug\plugin_registrar.obj
+[ +569 ms]   flutter_wrapper_plugin.vcxproj -> C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\build\windows\x64\flutter\Debug\flutter_wrapper_plugin.lib
+[  +71 ms] FinalizeBuildStatus:
+[        ]   Deleting file "flutter_wrapper_plugin.dir\Debug\flutter_.37E6F4C7.tlog\unsuccessfulbuild".
+[        ]   Touching "flutter_wrapper_plugin.dir\Debug\flutter_.37E6F4C7.tlog\flutter_wrapper_plugin.lastbuildstate".
+[   +1 ms] Done Building Project "C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\build\windows\x64\flutter\flutter_wrapper_plugin.vcxproj" (default targets).
+[  +13 ms] PrepareForBuild:
+[        ]   Creating directory "file_selector_windows_plugin.dir\Debug\".
+[   +8 ms]   Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+[        ]   Creating directory "C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\build\windows\x64\plugins\file_selector_windows\Debug\".
+[   +2 ms]   Creating directory "file_selector_windows_plugin.dir\Debug\file_sel.1F184127.tlog\".
+[   +5 ms] InitializeBuildStatus:
+[        ]   Creating "file_selector_windows_plugin.dir\Debug\file_sel.1F184127.tlog\unsuccessfulbuild" because "AlwaysCreate" was specified.
+[        ]   Touching "file_selector_windows_plugin.dir\Debug\file_sel.1F184127.tlog\unsuccessfulbuild".
+[ +117 ms] CustomBuild:
+[        ]   Building Custom Rule C:/Users/rudra/OneDrive/Desktop/Projects/Glucopatch(1)/windows/flutter/ephemeral/.plugin_symlinks/file_selector_windows/windows/CMakeLists.txt
+[ +119 ms] ClCompile:
+[        ]   C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\HostX64\x64\CL.exe /c /I"C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\windows\flutter\ephemeral" /I"C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\windows\flutter\ephemeral\cpp_client_wrapper\include" /Zi /nologo /W4 /WX /diagnostics:column /Od /Ob0 /D _WINDLL /D _UNICODE /D UNICODE /D WIN32 /D _WINDOWS /D _HAS_EXCEPTIONS=0 /D _DEBUG /D FLUTTER_PLUGIN_IMPL /D _HAS_EXCEPTIONS=1 /D UNICODE /D _UNICODE /D "CMAKE_INTDIR=\"Debug\"" /D file_selector_windows_plugin_EXPORTS /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /std:c++17 /Fo"file_selector_windows_plugin.dir\Debug\\" /Fd"file_selector_windows_plugin.dir\Debug\vc143.pdb" /external:W4 /Gd /TP /wd4100 /errorReport:queue "C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\windows\flutter\ephemeral\.plugin_symlinks\file_selector_windows\windows\file_selector_windows.cpp" "C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\windows\flutter\ephemeral\.plugin_symlinks\file_selector_windows\windows\file_dialog_controller.cpp" "C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\windows\flutter\ephemeral\.plugin_symlinks\file_selector_windows\windows\file_selector_plugin.cpp" "C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\windows\flutter\ephemeral\.plugin_symlinks\file_selector_windows\windows\messages.g.cpp" "C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\windows\flutter\ephemeral\.plugin_symlinks\file_selector_windows\windows\string_utils.cpp"
+[  +87 ms]   file_selector_windows.cpp
+[+2857 ms]   file_dialog_controller.cpp
+[+1367 ms]   file_selector_plugin.cpp
+[+2708 ms]   messages.g.cpp
+[+1786 ms]   string_utils.cpp
+[+1247 ms]   Generating Code...
+[ +450 ms] Link:
+[        ]   C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\HostX64\x64\link.exe /ERRORREPORT:QUEUE /OUT:"C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\build\windows\x64\plugins\file_selector_windows\Debug\file_selector_windows_plugin.dll" /INCREMENTAL /ILK:"file_selector_windows_plugin.dir\Debug\file_selector_windows_plugin.ilk" /NOLOGO ..\..\flutter\Debug\flutter_wrapper_plugin.lib "C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\windows\flutter\ephemeral\flutter_windows.dll.lib" kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/rudra/OneDrive/Desktop/Projects/Glucopatch(1)/build/windows/x64/plugins/file_selector_windows/Debug/file_selector_windows_plugin.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"C:/Users/rudra/OneDrive/Desktop/Projects/Glucopatch(1)/build/windows/x64/plugins/file_selector_windows/Debug/file_selector_windows_plugin.lib" /MACHINE:X64  /machine:x64 /DLL file_selector_windows_plugin.dir\Debug\file_selector_windows.obj
+[        ]   file_selector_windows_plugin.dir\Debug\file_dialog_controller.obj
+[        ]   file_selector_windows_plugin.dir\Debug\file_selector_plugin.obj
+[        ]   file_selector_windows_plugin.dir\Debug\messages.g.obj
+[        ]   file_selector_windows_plugin.dir\Debug\string_utils.obj
+[ +197 ms]      Creating library C:/Users/rudra/OneDrive/Desktop/Projects/Glucopatch(1)/build/windows/x64/plugins/file_selector_windows/Debug/file_selector_windows_plugin.lib and object C:/Users/rudra/OneDrive/Desktop/Projects/Glucopatch(1)/build/windows/x64/plugins/file_selector_windows/Debug/file_selector_windows_plugin.exp
+[ +212 ms]   file_selector_windows_plugin.vcxproj -> C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\build\windows\x64\plugins\file_selector_windows\Debug\file_selector_windows_plugin.dll
+[  +10 ms] FinalizeBuildStatus:
+[        ]   Deleting file "file_selector_windows_plugin.dir\Debug\file_sel.1F184127.tlog\unsuccessfulbuild".
+[        ]   Touching "file_selector_windows_plugin.dir\Debug\file_sel.1F184127.tlog\file_selector_windows_plugin.lastbuildstate".
+[        ] Done Building Project "C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\build\windows\x64\plugins\file_selector_windows\file_selector_windows_plugin.vcxproj" (default targets).
+[  +33 ms] Project "C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\build\windows\x64\ALL_BUILD.vcxproj" (3) is building "C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\build\windows\x64\plugins\flutter_blue_plus_winrt\flutter_blue_plus_winrt_plugin.vcxproj" (7) on node 1 (default targets).
+[        ] PrepareForBuild:
+[        ]   Creating directory "flutter_blue_plus_winrt_plugin.dir\Debug\".
+[   +3 ms]   Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+[        ]   Creating directory "C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\build\windows\x64\plugins\flutter_blue_plus_winrt\Debug\".
+[        ]   Creating directory "flutter_blue_plus_winrt_plugin.dir\Debug\flutter_.6EC78FE1.tlog\".
+[   +3 ms] InitializeBuildStatus:
+[        ]   Creating "flutter_blue_plus_winrt_plugin.dir\Debug\flutter_.6EC78FE1.tlog\unsuccessfulbuild" because "AlwaysCreate" was specified.
+[        ]   Touching "flutter_blue_plus_winrt_plugin.dir\Debug\flutter_.6EC78FE1.tlog\unsuccessfulbuild".
+[  +95 ms] CustomBuild:
+[        ]   Building Custom Rule C:/Users/rudra/OneDrive/Desktop/Projects/Glucopatch(1)/windows/flutter/ephemeral/.plugin_symlinks/flutter_blue_plus_winrt/windows/CMakeLists.txt
+[ +109 ms] ClCompile:
+[        ]   C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\HostX64\x64\CL.exe /c /I"C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\windows\flutter\ephemeral" /I"C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\windows\flutter\ephemeral\cpp_client_wrapper\include" /Zi /nologo /W4 /WX /diagnostics:column /Od /Ob0 /D _WINDLL /D _UNICODE /D UNICODE /D WIN32 /D _WINDOWS /D _HAS_EXCEPTIONS=0 /D _DEBUG /D FLUTTER_PLUGIN_IMPL /D UNICODE /D _UNICODE /D "CMAKE_INTDIR=\"Debug\"" /D flutter_blue_plus_winrt_plugin_EXPORTS /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /std:c++20 /Fo"flutter_blue_plus_winrt_plugin.dir\Debug\\" /Fd"flutter_blue_plus_winrt_plugin.dir\Debug\vc143.pdb" /external:W4 /Gd /TP /wd4100 /errorReport:queue "C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\windows\flutter\ephemeral\.plugin_symlinks\flutter_blue_plus_winrt\windows\flutter_blue_plus_winrt_plugin_c_api.cpp" "C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\windows\flutter\ephemeral\.plugin_symlinks\flutter_blue_plus_winrt\windows\flutter_blue_plus_winrt_plugin.cpp"
+[  +94 ms]   flutter_blue_plus_winrt_plugin_c_api.cpp
+[+8020 ms]   flutter_blue_plus_winrt_plugin.cpp
+[+13092 ms]   Generating Code...
+[+1280 ms] Link:
+[        ]   C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\HostX64\x64\link.exe /ERRORREPORT:QUEUE /OUT:"C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\build\windows\x64\plugins\flutter_blue_plus_winrt\Debug\flutter_blue_plus_winrt_plugin.dll" /INCREMENTAL /ILK:"flutter_blue_plus_winrt_plugin.dir\Debug\flutter_blue_plus_winrt_plugin.ilk" /NOLOGO ..\..\flutter\Debug\flutter_wrapper_plugin.lib runtimeobject.lib ole32.lib "C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\windows\flutter\ephemeral\flutter_windows.dll.lib" kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/rudra/OneDrive/Desktop/Projects/Glucopatch(1)/build/windows/x64/plugins/flutter_blue_plus_winrt/Debug/flutter_blue_plus_winrt_plugin.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"C:/Users/rudra/OneDrive/Desktop/Projects/Glucopatch(1)/build/windows/x64/plugins/flutter_blue_plus_winrt/Debug/flutter_blue_plus_winrt_plugin.lib" /MACHINE:X64  /machine:x64 /DLL flutter_blue_plus_winrt_plugin.dir\Debug\flutter_blue_plus_winrt_plugin_c_api.obj
+[        ]   flutter_blue_plus_winrt_plugin.dir\Debug\flutter_blue_plus_winrt_plugin.obj
+[ +177 ms]      Creating library C:/Users/rudra/OneDrive/Desktop/Projects/Glucopatch(1)/build/windows/x64/plugins/flutter_blue_plus_winrt/Debug/flutter_blue_plus_winrt_plugin.lib and object C:/Users/rudra/OneDrive/Desktop/Projects/Glucopatch(1)/build/windows/x64/plugins/flutter_blue_plus_winrt/Debug/flutter_blue_plus_winrt_plugin.exp
+[ +273 ms]   flutter_blue_plus_winrt_plugin.vcxproj -> C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\build\windows\x64\plugins\flutter_blue_plus_winrt\Debug\flutter_blue_plus_winrt_plugin.dll
+[  +12 ms] FinalizeBuildStatus:
+[        ]   Deleting file "flutter_blue_plus_winrt_plugin.dir\Debug\flutter_.6EC78FE1.tlog\unsuccessfulbuild".
+[        ]   Touching "flutter_blue_plus_winrt_plugin.dir\Debug\flutter_.6EC78FE1.tlog\flutter_blue_plus_winrt_plugin.lastbuildstate".
+[   +1 ms] Done Building Project "C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\build\windows\x64\plugins\flutter_blue_plus_winrt\flutter_blue_plus_winrt_plugin.vcxproj" (default targets).
+[  +38 ms] Project "C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\build\windows\x64\ALL_BUILD.vcxproj" (3) is building "C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\build\windows\x64\flutter\flutter_wrapper_app.vcxproj" (8) on node 1 (default targets).
+[        ] PrepareForBuild:
+[        ]   Creating directory "flutter_wrapper_app.dir\Debug\".
+[   +4 ms]   Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+[        ]   Creating directory "flutter_wrapper_app.dir\Debug\flutter_.934E8CBB.tlog\".
+[   +3 ms] InitializeBuildStatus:
+[        ]   Creating "flutter_wrapper_app.dir\Debug\flutter_.934E8CBB.tlog\unsuccessfulbuild" because "AlwaysCreate" was specified.
+[        ]   Touching "flutter_wrapper_app.dir\Debug\flutter_.934E8CBB.tlog\unsuccessfulbuild".
+[ +109 ms] CustomBuild:
+[        ]   Building Custom Rule C:/Users/rudra/OneDrive/Desktop/Projects/Glucopatch(1)/windows/flutter/CMakeLists.txt
+[  +99 ms] ClCompile:
+[        ]   C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\HostX64\x64\CL.exe /c /I"C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\windows\flutter\ephemeral\cpp_client_wrapper\include" /I"C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\windows\flutter\ephemeral" /Zi /nologo /W4 /WX /diagnostics:column /Od /Ob0 /D _UNICODE /D UNICODE /D WIN32 /D _WINDOWS /D _HAS_EXCEPTIONS=0 /D _DEBUG /D UNICODE /D _UNICODE /D "CMAKE_INTDIR=\"Debug\"" /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /std:c++17 /Fo"flutter_wrapper_app.dir\Debug\\" /Fd"C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\build\windows\x64\flutter\Debug\flutter_wrapper_app.pdb" /external:W4 /Gd /TP /wd4100 /errorReport:queue "C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\windows\flutter\ephemeral\cpp_client_wrapper\core_implementations.cc" "C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\windows\flutter\ephemeral\cpp_client_wrapper\standard_codec.cc" "C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\windows\flutter\ephemeral\cpp_client_wrapper\flutter_engine.cc" "C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\windows\flutter\ephemeral\cpp_client_wrapper\flutter_view_controller.cc"
+[  +87 ms]   core_implementations.cc
+[+1674 ms]   standard_codec.cc
+[+1844 ms]   flutter_engine.cc
+[+1628 ms]   flutter_view_controller.cc
+[+1520 ms]   Generating Code...
+[ +431 ms] Lib:
+[        ]   C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\HostX64\x64\Lib.exe /OUT:"C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\build\windows\x64\flutter\Debug\flutter_wrapper_app.lib" /NOLOGO /MACHINE:X64  /machine:x64 flutter_wrapper_app.dir\Debug\core_implementations.obj
+[        ]   flutter_wrapper_app.dir\Debug\standard_codec.obj
+[        ]   flutter_wrapper_app.dir\Debug\flutter_engine.obj
+[        ]   flutter_wrapper_app.dir\Debug\flutter_view_controller.obj
+[ +212 ms]   flutter_wrapper_app.vcxproj -> C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\build\windows\x64\flutter\Debug\flutter_wrapper_app.lib
+[  +27 ms] FinalizeBuildStatus:
+[        ]   Deleting file "flutter_wrapper_app.dir\Debug\flutter_.934E8CBB.tlog\unsuccessfulbuild".
+[        ]   Touching "flutter_wrapper_app.dir\Debug\flutter_.934E8CBB.tlog\flutter_wrapper_app.lastbuildstate".
+[   +1 ms] Done Building Project "C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\build\windows\x64\flutter\flutter_wrapper_app.vcxproj" (default targets).
+[ +114 ms] Project "C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\build\windows\x64\ALL_BUILD.vcxproj" (3) is building "C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\build\windows\x64\runner\glucopatch.vcxproj" (9) on node 1 (default targets).
+[        ] Project "C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\build\windows\x64\runner\glucopatch.vcxproj" (9) is building "C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\build\windows\x64\plugins\permission_handler_windows\permission_handler_windows_plugin.vcxproj" (10) on node 1 (default targets).
+[        ] PrepareForBuild:
+[        ]   Creating directory "permission_handler_windows_plugin.dir\Debug\".
+[   +5 ms]   Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+[        ]   Creating directory "C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\build\windows\x64\plugins\permission_handler_windows\Debug\".
+[        ]   Creating directory "permission_handler_windows_plugin.dir\Debug\permissi.15106174.tlog\".
+[   +6 ms] InitializeBuildStatus:
+[        ]   Creating "permission_handler_windows_plugin.dir\Debug\permissi.15106174.tlog\unsuccessfulbuild" because "AlwaysCreate" was specified.
+[        ]   Touching "permission_handler_windows_plugin.dir\Debug\permissi.15106174.tlog\unsuccessfulbuild".
+[  +91 ms] CustomBuild:
+[        ]   Building Custom Rule C:/Users/rudra/OneDrive/Desktop/Projects/Glucopatch(1)/windows/flutter/ephemeral/.plugin_symlinks/permission_handler_windows/windows/CMakeLists.txt
+[  +85 ms] ClCompile:
+[        ]   C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\HostX64\x64\CL.exe /c /I"C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\windows\flutter\ephemeral" /I"C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\windows\flutter\ephemeral\cpp_client_wrapper\include" /Zi /nologo /W4 /WX /diagnostics:column /Od /Ob0 /D _WINDLL /D _UNICODE /D UNICODE /D WIN32 /D _WINDOWS /D _HAS_EXCEPTIONS=0 /D _DEBUG /D FLUTTER_PLUGIN_IMPL /D UNICODE /D _UNICODE /D "CMAKE_INTDIR=\"Debug\"" /D permission_handler_windows_plugin_EXPORTS /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /std:c++20 /Fo"permission_handler_windows_plugin.dir\Debug\\" /Fd"permission_handler_windows_plugin.dir\Debug\vc143.pdb" /external:W0 /Gd /TP /wd4100 /errorReport:queue  /external:I "C:/Users/rudra/OneDrive/Desktop/Projects/Glucopatch(1)/build/windows/x64/include" /await "C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\windows\flutter\ephemeral\.plugin_symlinks\permission_handler_windows\windows\permission_handler_windows_plugin.cpp"
+[  +90 ms]   permission_handler_windows_plugin.cpp
+[+8513 ms] Link:
+[        ]   C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\HostX64\x64\link.exe /ERRORREPORT:QUEUE /OUT:"C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\build\windows\x64\plugins\permission_handler_windows\Debug\permission_handler_windows_plugin.dll" /INCREMENTAL /ILK:"permission_handler_windows_plugin.dir\Debug\permission_handler_windows_plugin.ilk" /NOLOGO ..\..\flutter\Debug\flutter_wrapper_plugin.lib "C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\windows\flutter\ephemeral\flutter_windows.dll.lib" kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/rudra/OneDrive/Desktop/Projects/Glucopatch(1)/build/windows/x64/plugins/permission_handler_windows/Debug/permission_handler_windows_plugin.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"C:/Users/rudra/OneDrive/Desktop/Projects/Glucopatch(1)/build/windows/x64/plugins/permission_handler_windows/Debug/permission_handler_windows_plugin.lib" /MACHINE:X64  /machine:x64 /DLL permission_handler_windows_plugin.dir\Debug\permission_handler_windows_plugin.obj
+[ +172 ms]      Creating library C:/Users/rudra/OneDrive/Desktop/Projects/Glucopatch(1)/build/windows/x64/plugins/permission_handler_windows/Debug/permission_handler_windows_plugin.lib and object C:/Users/rudra/OneDrive/Desktop/Projects/Glucopatch(1)/build/windows/x64/plugins/permission_handler_windows/Debug/permission_handler_windows_plugin.exp
+[ +176 ms]   permission_handler_windows_plugin.vcxproj -> C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\build\windows\x64\plugins\permission_handler_windows\Debug\permission_handler_windows_plugin.dll
+[  +12 ms] FinalizeBuildStatus:
+[        ]   Deleting file "permission_handler_windows_plugin.dir\Debug\permissi.15106174.tlog\unsuccessfulbuild".
+[        ]   Touching "permission_handler_windows_plugin.dir\Debug\permissi.15106174.tlog\permission_handler_windows_plugin.lastbuildstate".
+[   +1 ms] Done Building Project "C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\build\windows\x64\plugins\permission_handler_windows\permission_handler_windows_plugin.vcxproj" (default targets).
+[  +28 ms] Project "C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\build\windows\x64\runner\glucopatch.vcxproj" (9) is building "C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\build\windows\x64\plugins\printing\printing_plugin.vcxproj" (11) on node 1 (default targets).
+[        ] PrepareForBuild:
+[        ]   Creating directory "printing_plugin.dir\Debug\".
+[   +2 ms]   Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+[        ]   Creating directory "C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\build\windows\x64\plugins\printing\Debug\".
+[        ]   Creating directory "printing_plugin.dir\Debug\printing_plugin.tlog\".
+[   +2 ms] InitializeBuildStatus:
+[        ]   Creating "printing_plugin.dir\Debug\printing_plugin.tlog\unsuccessfulbuild" because "AlwaysCreate" was specified.
+[        ]   Touching "printing_plugin.dir\Debug\printing_plugin.tlog\unsuccessfulbuild".
+[  +88 ms] CustomBuild:
+[        ]   Building Custom Rule C:/Users/rudra/OneDrive/Desktop/Projects/Glucopatch(1)/windows/flutter/ephemeral/.plugin_symlinks/printing/windows/CMakeLists.txt
+[  +99 ms] ClCompile:
+[        ]   C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\HostX64\x64\CL.exe /c /I"C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\windows\flutter\ephemeral" /I"C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\windows\flutter\ephemeral\cpp_client_wrapper\include" /Zi /nologo /W4 /WX /diagnostics:column /Od /Ob0 /D _WINDLL /D _UNICODE /D UNICODE /D WIN32 /D _WINDOWS /D _HAS_EXCEPTIONS=0 /D _DEBUG /D FLUTTER_PLUGIN_IMPL /D UNICODE /D _UNICODE /D "CMAKE_INTDIR=\"Debug\"" /D printing_plugin_EXPORTS /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /std:c++17 /Fo"printing_plugin.dir\Debug\\" /Fd"printing_plugin.dir\Debug\vc143.pdb" /external:W0 /Gd /TP /wd4100 /errorReport:queue  /external:I "C:/Users/rudra/OneDrive/Desktop/Projects/Glucopatch(1)/build/windows/x64/pdfium-src/include" /external:I "C:/Users/rudra/OneDrive/Desktop/Projects/Glucopatch(1)/build/windows/x64/pdfium-src/include/cpp" "C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\windows\flutter\ephemeral\.plugin_symlinks\printing\windows\printing.cpp" "C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\windows\flutter\ephemeral\.plugin_symlinks\printing\windows\printing_plugin.cpp" "C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\windows\flutter\ephemeral\.plugin_symlinks\printing\windows\print_job.cpp"
+[  +63 ms]   printing.cpp
+[+2206 ms]   printing_plugin.cpp
+[+2607 ms]   print_job.cpp
+[+2395 ms]   Generating Code...
+[ +446 ms] Link:
+[        ]   C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\HostX64\x64\link.exe /ERRORREPORT:QUEUE /OUT:"C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\build\windows\x64\plugins\printing\Debug\printing_plugin.dll" /INCREMENTAL /ILK:"printing_plugin.dir\Debug\printing_plugin.ilk" /NOLOGO "..\..\pdfium-src\lib\pdfium.dll.lib" ..\..\flutter\Debug\flutter_wrapper_plugin.lib "C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\windows\flutter\ephemeral\flutter_windows.dll.lib" kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/rudra/OneDrive/Desktop/Projects/Glucopatch(1)/build/windows/x64/plugins/printing/Debug/printing_plugin.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"C:/Users/rudra/OneDrive/Desktop/Projects/Glucopatch(1)/build/windows/x64/plugins/printing/Debug/printing_plugin.lib" /MACHINE:X64  /machine:x64 /DLL printing_plugin.dir\Debug\printing.obj
+[        ]   printing_plugin.dir\Debug\printing_plugin.obj
+[        ]   printing_plugin.dir\Debug\print_job.obj
+[ +162 ms]      Creating library C:/Users/rudra/OneDrive/Desktop/Projects/Glucopatch(1)/build/windows/x64/plugins/printing/Debug/printing_plugin.lib and object C:/Users/rudra/OneDrive/Desktop/Projects/Glucopatch(1)/build/windows/x64/plugins/printing/Debug/printing_plugin.exp
+[ +270 ms]   printing_plugin.vcxproj -> C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\build\windows\x64\plugins\printing\Debug\printing_plugin.dll
+[  +17 ms] FinalizeBuildStatus:
+[        ]   Deleting file "printing_plugin.dir\Debug\printing_plugin.tlog\unsuccessfulbuild".
+[   +1 ms]   Touching "printing_plugin.dir\Debug\printing_plugin.tlog\printing_plugin.lastbuildstate".
+[        ] Done Building Project "C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\build\windows\x64\plugins\printing\printing_plugin.vcxproj" (default targets).
+[  +31 ms] Project "C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\build\windows\x64\runner\glucopatch.vcxproj" (9) is building "C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\build\windows\x64\plugins\rive_native\rive_native_plugin.vcxproj" (12) on node 1 (default targets).
+[        ] PrepareForBuild:
+[        ]   Creating directory "rive_native_plugin.dir\Debug\".
+[   +3 ms]   Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+[        ]   Creating directory "C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\build\windows\x64\plugins\rive_native\Debug\".
+[   +2 ms]   Creating directory "rive_native_plugin.dir\Debug\rive_nat.A8922D8A.tlog\".
+[   +3 ms] InitializeBuildStatus:
+[        ]   Creating "rive_native_plugin.dir\Debug\rive_nat.A8922D8A.tlog\unsuccessfulbuild" because "AlwaysCreate" was specified.
+[        ]   Touching "rive_native_plugin.dir\Debug\rive_nat.A8922D8A.tlog\unsuccessfulbuild".
+[ +107 ms] CustomBuild:
+[        ]   Building Custom Rule C:/Users/rudra/OneDrive/Desktop/Projects/Glucopatch(1)/windows/flutter/ephemeral/.plugin_symlinks/rive_native/windows/CMakeLists.txt
+[  +72 ms] ClCompile:
+[        ]   C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\HostX64\x64\CL.exe /c /I"C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\windows\flutter\ephemeral\.plugin_symlinks\rive_native\windows\include\external" /I"C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\windows\flutter\ephemeral\.plugin_symlinks\rive_native\windows\include" /I"C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\windows\flutter\ephemeral" /I"C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\windows\flutter\ephemeral\cpp_client_wrapper\include" /Zi /nologo /W4 /WX /diagnostics:column /Od /Ob0 /D _WINDLL /D _UNICODE /D UNICODE /D WIN32 /D _WINDOWS /D _HAS_EXCEPTIONS=0 /D _DEBUG /D FLUTTER_PLUGIN_IMPL /D UNICODE /D _UNICODE /D "CMAKE_INTDIR=\"Debug\"" /D rive_native_plugin_EXPORTS /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /std:c++20 /Fo"rive_native_plugin.dir\Debug\\" /Fd"rive_native_plugin.dir\Debug\vc143.pdb" /external:W4 /Gd /TP /wd4100 /errorReport:queue  /utf-8 "C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\windows\flutter\ephemeral\.plugin_symlinks\rive_native\windows\rive_native_plugin.cpp" "C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\windows\flutter\ephemeral\.plugin_symlinks\rive_native\windows\rive_native_plugin_c_api.cpp"
+[  +72 ms]   rive_native_plugin.cpp
+[+7715 ms]   rive_native_plugin_c_api.cpp
+[+2797 ms]   Generating Code...
+[ +779 ms] Link:
+[        ]   C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\HostX64\x64\link.exe /ERRORREPORT:QUEUE /OUT:"C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\build\windows\x64\plugins\rive_native\Debug\rive_native_plugin.dll" /INCREMENTAL /ILK:"rive_native_plugin.dir\Debug\rive_native_plugin.ilk" /NOLOGO ..\..\flutter\Debug\flutter_wrapper_plugin.lib d3d11.lib dxgi.lib "C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\windows\flutter\ephemeral\.plugin_symlinks\rive_native\windows\bin\lib\debug\rive_native.lib" "C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\windows\flutter\ephemeral\flutter_windows.dll.lib" kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/rudra/OneDrive/Desktop/Projects/Glucopatch(1)/build/windows/x64/plugins/rive_native/Debug/rive_native_plugin.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"C:/Users/rudra/OneDrive/Desktop/Projects/Glucopatch(1)/build/windows/x64/plugins/rive_native/Debug/rive_native_plugin.lib" /MACHINE:X64  /machine:x64 /DLL rive_native_plugin.dir\Debug\rive_native_plugin.obj
+[        ]   rive_native_plugin.dir\Debug\rive_native_plugin_c_api.obj
+[ +221 ms]      Creating library C:/Users/rudra/OneDrive/Desktop/Projects/Glucopatch(1)/build/windows/x64/plugins/rive_native/Debug/rive_native_plugin.lib and object C:/Users/rudra/OneDrive/Desktop/Projects/Glucopatch(1)/build/windows/x64/plugins/rive_native/Debug/rive_native_plugin.exp
+[ +220 ms]   rive_native_plugin.vcxproj -> C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\build\windows\x64\plugins\rive_native\Debug\rive_native_plugin.dll
+[   +8 ms] FinalizeBuildStatus:
+[        ]   Deleting file "rive_native_plugin.dir\Debug\rive_nat.A8922D8A.tlog\unsuccessfulbuild".
+[        ]   Touching "rive_native_plugin.dir\Debug\rive_nat.A8922D8A.tlog\rive_native_plugin.lastbuildstate".
+[        ] Done Building Project "C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\build\windows\x64\plugins\rive_native\rive_native_plugin.vcxproj" (default targets).
+[  +30 ms] Project "C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\build\windows\x64\runner\glucopatch.vcxproj" (9) is building "C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\build\windows\x64\plugins\share_plus\share_plus_plugin.vcxproj" (13) on node 1 (default targets).
+[        ] PrepareForBuild:
+[        ]   Creating directory "share_plus_plugin.dir\Debug\".
+[   +2 ms]   Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+[        ]   Creating directory "C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\build\windows\x64\plugins\share_plus\Debug\".
+[        ]   Creating directory "share_plus_plugin.dir\Debug\share_pl.0B47338D.tlog\".
+[   +2 ms] InitializeBuildStatus:
+[        ]   Creating "share_plus_plugin.dir\Debug\share_pl.0B47338D.tlog\unsuccessfulbuild" because "AlwaysCreate" was specified.
+[        ]   Touching "share_plus_plugin.dir\Debug\share_pl.0B47338D.tlog\unsuccessfulbuild".
+[  +99 ms] CustomBuild:
+[        ]   Building Custom Rule C:/Users/rudra/OneDrive/Desktop/Projects/Glucopatch(1)/windows/flutter/ephemeral/.plugin_symlinks/share_plus/windows/CMakeLists.txt
+[  +71 ms] ClCompile:
+[        ]   C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\HostX64\x64\CL.exe /c /I"C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\windows\flutter\ephemeral" /I"C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\windows\flutter\ephemeral\cpp_client_wrapper\include" /Zi /nologo /W4 /WX /diagnostics:column /Od /Ob0 /D _WINDLL /D _UNICODE /D UNICODE /D WIN32 /D _WINDOWS /D _HAS_EXCEPTIONS=0 /D _DEBUG /D FLUTTER_PLUGIN_IMPL /D UNICODE /D _UNICODE /D "CMAKE_INTDIR=\"Debug\"" /D share_plus_plugin_EXPORTS /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /std:c++17 /Fo"share_plus_plugin.dir\Debug\\" /Fd"share_plus_plugin.dir\Debug\vc143.pdb" /external:W4 /Gd /TP /wd4100 /errorReport:queue "C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\windows\flutter\ephemeral\.plugin_symlinks\share_plus\windows\share_plus_plugin_c_api.cpp" "C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\windows\flutter\ephemeral\.plugin_symlinks\share_plus\windows\share_plus_plugin.cpp"
+[  +63 ms]   share_plus_plugin_c_api.cpp
+[+5232 ms]   share_plus_plugin.cpp
+[+5377 ms]   Generating Code...
+[ +923 ms] Link:
+[        ]   C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\HostX64\x64\link.exe /ERRORREPORT:QUEUE /OUT:"C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\build\windows\x64\plugins\share_plus\Debug\share_plus_plugin.dll" /INCREMENTAL /ILK:"share_plus_plugin.dir\Debug\share_plus_plugin.ilk" /NOLOGO ..\..\flutter\Debug\flutter_wrapper_plugin.lib "C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\windows\flutter\ephemeral\flutter_windows.dll.lib" kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/rudra/OneDrive/Desktop/Projects/Glucopatch(1)/build/windows/x64/plugins/share_plus/Debug/share_plus_plugin.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"C:/Users/rudra/OneDrive/Desktop/Projects/Glucopatch(1)/build/windows/x64/plugins/share_plus/Debug/share_plus_plugin.lib" /MACHINE:X64  /machine:x64 /DLL share_plus_plugin.dir\Debug\share_plus_plugin_c_api.obj
+[        ]   share_plus_plugin.dir\Debug\share_plus_plugin.obj
+[ +185 ms]      Creating library C:/Users/rudra/OneDrive/Desktop/Projects/Glucopatch(1)/build/windows/x64/plugins/share_plus/Debug/share_plus_plugin.lib and object C:/Users/rudra/OneDrive/Desktop/Projects/Glucopatch(1)/build/windows/x64/plugins/share_plus/Debug/share_plus_plugin.exp
+[ +227 ms]   share_plus_plugin.vcxproj -> C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\build\windows\x64\plugins\share_plus\Debug\share_plus_plugin.dll
+[   +8 ms] FinalizeBuildStatus:
+[        ]   Deleting file "share_plus_plugin.dir\Debug\share_pl.0B47338D.tlog\unsuccessfulbuild".
+[        ]   Touching "share_plus_plugin.dir\Debug\share_pl.0B47338D.tlog\share_plus_plugin.lastbuildstate".
+[        ] Done Building Project "C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\build\windows\x64\plugins\share_plus\share_plus_plugin.vcxproj" (default targets).
+[  +27 ms] Project "C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\build\windows\x64\runner\glucopatch.vcxproj" (9) is building "C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\build\windows\x64\plugins\url_launcher_windows\url_launcher_windows_plugin.vcxproj" (14) on node 1 (default targets).
+[        ] PrepareForBuild:
+[        ]   Creating directory "url_launcher_windows_plugin.dir\Debug\".
+[   +3 ms]   Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+[        ]   Creating directory "C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\build\windows\x64\plugins\url_launcher_windows\Debug\".
+[        ]   Creating directory "url_launcher_windows_plugin.dir\Debug\url_laun.AFDC50BE.tlog\".
+[  +11 ms] InitializeBuildStatus:
+[        ]   Creating "url_launcher_windows_plugin.dir\Debug\url_laun.AFDC50BE.tlog\unsuccessfulbuild" because "AlwaysCreate" was specified.
+[        ]   Touching "url_launcher_windows_plugin.dir\Debug\url_laun.AFDC50BE.tlog\unsuccessfulbuild".
+[ +107 ms] CustomBuild:
+[        ]   Building Custom Rule C:/Users/rudra/OneDrive/Desktop/Projects/Glucopatch(1)/windows/flutter/ephemeral/.plugin_symlinks/url_launcher_windows/windows/CMakeLists.txt
+[ +103 ms] ClCompile:
+[        ]   C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\HostX64\x64\CL.exe /c /I"C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\windows\flutter\ephemeral" /I"C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\windows\flutter\ephemeral\cpp_client_wrapper\include" /Zi /nologo /W4 /WX /diagnostics:column /Od /Ob0 /D _WINDLL /D _UNICODE /D UNICODE /D WIN32 /D _WINDOWS /D _HAS_EXCEPTIONS=0 /D _DEBUG /D FLUTTER_PLUGIN_IMPL /D UNICODE /D _UNICODE /D "CMAKE_INTDIR=\"Debug\"" /D url_launcher_windows_plugin_EXPORTS /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /std:c++17 /Fo"url_launcher_windows_plugin.dir\Debug\\" /Fd"url_launcher_windows_plugin.dir\Debug\vc143.pdb" /external:W4 /Gd /TP /wd4100 /errorReport:queue "C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\windows\flutter\ephemeral\.plugin_symlinks\url_launcher_windows\windows\url_launcher_windows.cpp" "C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\windows\flutter\ephemeral\.plugin_symlinks\url_launcher_windows\windows\messages.g.cpp" "C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\windows\flutter\ephemeral\.plugin_symlinks\url_launcher_windows\windows\system_apis.cpp" "C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\windows\flutter\ephemeral\.plugin_symlinks\url_launcher_windows\windows\url_launcher_plugin.cpp"
+[  +97 ms]   url_launcher_windows.cpp
+[+2341 ms]   messages.g.cpp
+[+1474 ms]   system_apis.cpp
+[ +566 ms]   url_launcher_plugin.cpp
+[+2139 ms]   Generating Code...
+[ +327 ms] Link:
+[        ]   C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\HostX64\x64\link.exe /ERRORREPORT:QUEUE /OUT:"C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\build\windows\x64\plugins\url_launcher_windows\Debug\url_launcher_windows_plugin.dll" /INCREMENTAL /ILK:"url_launcher_windows_plugin.dir\Debug\url_launcher_windows_plugin.ilk" /NOLOGO ..\..\flutter\Debug\flutter_wrapper_plugin.lib shlwapi.lib "C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\windows\flutter\ephemeral\flutter_windows.dll.lib" kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/rudra/OneDrive/Desktop/Projects/Glucopatch(1)/build/windows/x64/plugins/url_launcher_windows/Debug/url_launcher_windows_plugin.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"C:/Users/rudra/OneDrive/Desktop/Projects/Glucopatch(1)/build/windows/x64/plugins/url_launcher_windows/Debug/url_launcher_windows_plugin.lib" /MACHINE:X64  /machine:x64 /DLL url_launcher_windows_plugin.dir\Debug\url_launcher_windows.obj
+[        ]   url_launcher_windows_plugin.dir\Debug\messages.g.obj
+[        ]   url_launcher_windows_plugin.dir\Debug\system_apis.obj
+[        ]   url_launcher_windows_plugin.dir\Debug\url_launcher_plugin.obj
+[ +166 ms]      Creating library C:/Users/rudra/OneDrive/Desktop/Projects/Glucopatch(1)/build/windows/x64/plugins/url_launcher_windows/Debug/url_launcher_windows_plugin.lib and object C:/Users/rudra/OneDrive/Desktop/Projects/Glucopatch(1)/build/windows/x64/plugins/url_launcher_windows/Debug/url_launcher_windows_plugin.exp
+[ +259 ms]   url_launcher_windows_plugin.vcxproj -> C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\build\windows\x64\plugins\url_launcher_windows\Debug\url_launcher_windows_plugin.dll
+[  +18 ms] FinalizeBuildStatus:
+[        ]   Deleting file "url_launcher_windows_plugin.dir\Debug\url_laun.AFDC50BE.tlog\unsuccessfulbuild".
+[        ]   Touching "url_launcher_windows_plugin.dir\Debug\url_laun.AFDC50BE.tlog\url_launcher_windows_plugin.lastbuildstate".
+[   +1 ms] Done Building Project "C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\build\windows\x64\plugins\url_launcher_windows\url_launcher_windows_plugin.vcxproj" (default targets).
+[  +13 ms] PrepareForBuild:
+[        ]   Creating directory "glucopatch.dir\Debug\".
+[   +3 ms]   Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+[        ]   Creating directory "C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\build\windows\x64\runner\Debug\".
+[   +1 ms]   Creating directory "glucopatch.dir\Debug\glucopatch.tlog\".
+[   +4 ms] InitializeBuildStatus:
+[        ]   Creating "glucopatch.dir\Debug\glucopatch.tlog\unsuccessfulbuild" because "AlwaysCreate" was specified.
+[        ]   Touching "glucopatch.dir\Debug\glucopatch.tlog\unsuccessfulbuild".
+[ +114 ms] CustomBuild:
+[        ]   Building Custom Rule C:/Users/rudra/OneDrive/Desktop/Projects/Glucopatch(1)/windows/runner/CMakeLists.txt
+[ +129 ms] ClCompile:
+[        ]   C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\HostX64\x64\CL.exe /c /I"C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\windows" /I"C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\windows\flutter\ephemeral" /I"C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\windows\flutter\ephemeral\cpp_client_wrapper\include" /I"C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\windows\flutter\ephemeral\.plugin_symlinks\file_selector_windows\windows\include" /I"C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\windows\flutter\ephemeral\.plugin_symlinks\flutter_blue_plus_winrt\windows\include" /I"C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\windows\flutter\ephemeral\.plugin_symlinks\permission_handler_windows\windows\include" /I"C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\windows\flutter\ephemeral\.plugin_symlinks\printing\windows\include" /I"C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\windows\flutter\ephemeral\.plugin_symlinks\rive_native\windows\include" /I"C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\windows\flutter\ephemeral\.plugin_symlinks\share_plus\windows\include" /I"C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\windows\flutter\ephemeral\.plugin_symlinks\url_launcher_windows\windows\include" /Zi /nologo /W4 /WX /diagnostics:column /Od /Ob0 /D _UNICODE /D UNICODE /D WIN32 /D _WINDOWS /D _HAS_EXCEPTIONS=0 /D _DEBUG /D "FLUTTER_VERSION=\"1.0.0+1\"" /D FLUTTER_VERSION_MAJOR=1 /D FLUTTER_VERSION_MINOR=0 /D FLUTTER_VERSION_PATCH=0 /D FLUTTER_VERSION_BUILD=1 /D NOMINMAX /D UNICODE /D _UNICODE /D "CMAKE_INTDIR=\"Debug\"" /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /std:c++17 /Fo"glucopatch.dir\Debug\\" /Fd"glucopatch.dir\Debug\vc143.pdb" /external:W4 /Gd /TP /wd4100 /errorReport:queue  /utf-8 "C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\windows\runner\flutter_window.cpp" "C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\windows\runner\main.cpp" "C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\windows\runner\utils.cpp" "C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\windows\runner\win32_window.cpp" "C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\windows\flutter\generated_plugin_registrant.cc"
+[ +102 ms]   flutter_window.cpp
+[+1657 ms]   main.cpp
+[+1472 ms]   utils.cpp
+[+1233 ms]   win32_window.cpp
+[+1196 ms]   generated_plugin_registrant.cc
+[ +378 ms]   Generating Code...
+[ +375 ms] ResourceCompile:
+[        ]   C:\Program Files (x86)\Windows Kits\10\bin\10.0.26100.0\x64\rc.exe /D _UNICODE /D UNICODE /D WIN32 /D _DEBUG /D _WINDOWS /D _HAS_EXCEPTIONS=0 /D "FLUTTER_VERSION=\\\"1.0.0+1\\\"" /D FLUTTER_VERSION_MAJOR=1 /D FLUTTER_VERSION_MINOR=0 /D FLUTTER_VERSION_PATCH=0 /D FLUTTER_VERSION_BUILD=1 /D NOMINMAX /D UNICODE /D _UNICODE /D "CMAKE_INTDIR=\\\"Debug\\\"" /l"0x0409" /I"C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\windows" /I"C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\windows\flutter\ephemeral" /I"C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\windows\flutter\ephemeral\cpp_client_wrapper\include" /I"C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\windows\flutter\ephemeral\.plugin_symlinks\file_selector_windows\windows\include" /I"C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\windows\flutter\ephemeral\.plugin_symlinks\flutter_blue_plus_winrt\windows\include" /I"C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\windows\flutter\ephemeral\.plugin_symlinks\permission_handler_windows\windows\include" /I"C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\windows\flutter\ephemeral\.plugin_symlinks\printing\windows\include" /I"C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\windows\flutter\ephemeral\.plugin_symlinks\rive_native\windows\include" /I"C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\windows\flutter\ephemeral\.plugin_symlinks\share_plus\windows\include" /I"C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\windows\flutter\ephemeral\.plugin_symlinks\url_launcher_windows\windows\include" /nologo /fo"glucopatch.dir\Debug\Runner.res" "C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\windows\runner\Runner.rc" 
+[ +147 ms] Link:
+[        ]   C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\HostX64\x64\link.exe /ERRORREPORT:QUEUE /OUT:"C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\build\windows\x64\runner\Debug\glucopatch.exe" /INCREMENTAL /ILK:"glucopatch.dir\Debug\glucopatch.ilk" /NOLOGO ..\flutter\Debug\flutter_wrapper_app.lib dwmapi.lib ..\plugins\file_selector_windows\Debug\file_selector_windows_plugin.lib ..\plugins\flutter_blue_plus_winrt\Debug\flutter_blue_plus_winrt_plugin.lib ..\plugins\permission_handler_windows\Debug\permission_handler_windows_plugin.lib ..\plugins\printing\Debug\printing_plugin.lib ..\plugins\rive_native\Debug\rive_native_plugin.lib ..\plugins\share_plus\Debug\share_plus_plugin.lib ..\plugins\url_launcher_windows\Debug\url_launcher_windows_plugin.lib "C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\windows\flutter\ephemeral\flutter_windows.dll.lib" kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /manifestinput:"C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\windows\runner\runner.exe.manifest" /DEBUG /PDB:"C:/Users/rudra/OneDrive/Desktop/Projects/Glucopatch(1)/build/windows/x64/runner/Debug/glucopatch.pdb" /SUBSYSTEM:WINDOWS /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"C:/Users/rudra/OneDrive/Desktop/Projects/Glucopatch(1)/build/windows/x64/runner/Debug/glucopatch.lib" /MACHINE:X64  /machine:x64 glucopatch.dir\Debug\Runner.res
+[        ]   glucopatch.dir\Debug\flutter_window.obj
+[        ]   glucopatch.dir\Debug\main.obj
+[        ]   glucopatch.dir\Debug\utils.obj
+[        ]   glucopatch.dir\Debug\win32_window.obj
+[        ]   glucopatch.dir\Debug\generated_plugin_registrant.obj
+[ +632 ms]   glucopatch.vcxproj -> C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\build\windows\x64\runner\Debug\glucopatch.exe
+[  +17 ms] FinalizeBuildStatus:
+[        ]   Deleting file "glucopatch.dir\Debug\glucopatch.tlog\unsuccessfulbuild".
+[        ]   Touching "glucopatch.dir\Debug\glucopatch.tlog\glucopatch.lastbuildstate".
+[   +1 ms] Done Building Project "C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\build\windows\x64\runner\glucopatch.vcxproj" (default targets).
+[  +12 ms] PrepareForBuild:
+[        ]   Creating directory "x64\Debug\ALL_BUILD\".
+[   +4 ms]   Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+[        ]   Creating directory "x64\Debug\ALL_BUILD\ALL_BUILD.tlog\".
+[   +2 ms] InitializeBuildStatus:
+[        ]   Creating "x64\Debug\ALL_BUILD\ALL_BUILD.tlog\unsuccessfulbuild" because "AlwaysCreate" was specified.
+[   +1 ms]   Touching "x64\Debug\ALL_BUILD\ALL_BUILD.tlog\unsuccessfulbuild".
+[ +118 ms] CustomBuild:
+[        ]   Building Custom Rule C:/Users/rudra/OneDrive/Desktop/Projects/Glucopatch(1)/windows/CMakeLists.txt
+[ +128 ms] FinalizeBuildStatus:
+[        ]   Deleting file "x64\Debug\ALL_BUILD\ALL_BUILD.tlog\unsuccessfulbuild".
+[   +1 ms]   Touching "x64\Debug\ALL_BUILD\ALL_BUILD.tlog\ALL_BUILD.lastbuildstate".
+[   +1 ms] Done Building Project "C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\build\windows\x64\ALL_BUILD.vcxproj" (default targets).
+[  +10 ms] PrepareForBuild:
+[        ]   Creating directory "x64\Debug\INSTALL\".
+[   +5 ms]   Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+[        ]   Creating directory "x64\Debug\INSTALL\INSTALL.tlog\".
+[   +5 ms] InitializeBuildStatus:
+[        ]   Creating "x64\Debug\INSTALL\INSTALL.tlog\unsuccessfulbuild" because "AlwaysCreate" was specified.
+[        ]   Touching "x64\Debug\INSTALL\INSTALL.tlog\unsuccessfulbuild".
+[ +123 ms] CustomBuild:
+[        ]   1>
+[  +39 ms] PostBuildEvent:
+[        ]   setlocal
+[        ]   "C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -DBUILD_TYPE=Debug -P cmake_install.cmake
+[        ]   if %errorlevel% neq 0 goto :cmEnd
+[        ]   :cmEnd
+[        ]   endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+[        ]   :cmErrorLevel
+[        ]   exit /b %1
+[        ]   :cmDone
+[        ]   if %errorlevel% neq 0 goto :VCEnd
+[        ]   :VCEnd
+[ +204 ms]   -- Install configuration: "Debug"
+[ +379 ms]   -- Installing: C:/Users/rudra/OneDrive/Desktop/Projects/Glucopatch(1)/build/windows/x64/runner/Debug/data/icudtl.dat
+[  +17 ms]   -- Installing: C:/Users/rudra/OneDrive/Desktop/Projects/Glucopatch(1)/build/windows/x64/runner/Debug/flutter_windows.dll
+[ +351 ms]   -- Installing: C:/Users/rudra/OneDrive/Desktop/Projects/Glucopatch(1)/build/windows/x64/runner/Debug/file_selector_windows_plugin.dll
+[  +87 ms]   -- Installing: C:/Users/rudra/OneDrive/Desktop/Projects/Glucopatch(1)/build/windows/x64/runner/Debug/flutter_blue_plus_winrt_plugin.dll
+[ +109 ms]   -- Installing: C:/Users/rudra/OneDrive/Desktop/Projects/Glucopatch(1)/build/windows/x64/runner/Debug/permission_handler_windows_plugin.dll
+[  +72 ms]   -- Installing: C:/Users/rudra/OneDrive/Desktop/Projects/Glucopatch(1)/build/windows/x64/runner/Debug/printing_plugin.dll
+[ +148 ms]   -- Installing: C:/Users/rudra/OneDrive/Desktop/Projects/Glucopatch(1)/build/windows/x64/runner/Debug/pdfium.dll
+[ +102 ms]   -- Installing: C:/Users/rudra/OneDrive/Desktop/Projects/Glucopatch(1)/build/windows/x64/runner/Debug/rive_native_plugin.dll
+[ +107 ms]   -- Installing: C:/Users/rudra/OneDrive/Desktop/Projects/Glucopatch(1)/build/windows/x64/runner/Debug/rive_native.dll
+[ +121 ms]   -- Installing: C:/Users/rudra/OneDrive/Desktop/Projects/Glucopatch(1)/build/windows/x64/runner/Debug/share_plus_plugin.dll
+[  +94 ms]   -- Installing: C:/Users/rudra/OneDrive/Desktop/Projects/Glucopatch(1)/build/windows/x64/runner/Debug/url_launcher_windows_plugin.dll
+[  +19 ms]   -- Up-to-date: C:/Users/rudra/OneDrive/Desktop/Projects/Glucopatch(1)/build/windows/x64/runner/Debug
+[ +123 ms]   -- Installing: C:/Users/rudra/OneDrive/Desktop/Projects/Glucopatch(1)/build/windows/x64/runner/Debug/sqlite3.x64.windows.dll
+[  +21 ms]   -- Installing: C:/Users/rudra/OneDrive/Desktop/Projects/Glucopatch(1)/build/windows/x64/runner/Debug/data/flutter_assets
+[   +3 ms]   -- Installing: C:/Users/rudra/OneDrive/Desktop/Projects/Glucopatch(1)/build/windows/x64/runner/Debug/data/flutter_assets/AssetManifest.bin
+[   +4 ms]   -- Installing: C:/Users/rudra/OneDrive/Desktop/Projects/Glucopatch(1)/build/windows/x64/runner/Debug/data/flutter_assets/FontManifest.json
+[   +4 ms]   -- Installing: C:/Users/rudra/OneDrive/Desktop/Projects/Glucopatch(1)/build/windows/x64/runner/Debug/data/flutter_assets/fonts
+[  +20 ms]   -- Installing: C:/Users/rudra/OneDrive/Desktop/Projects/Glucopatch(1)/build/windows/x64/runner/Debug/data/flutter_assets/fonts/MaterialIcons-Regular.otf
+[  +21 ms]   -- Installing: C:/Users/rudra/OneDrive/Desktop/Projects/Glucopatch(1)/build/windows/x64/runner/Debug/data/flutter_assets/kernel_blob.bin
+[ +476 ms]   -- Installing: C:/Users/rudra/OneDrive/Desktop/Projects/Glucopatch(1)/build/windows/x64/runner/Debug/data/flutter_assets/NativeAssetsManifest.json
+[   +1 ms]   -- Installing: C:/Users/rudra/OneDrive/Desktop/Projects/Glucopatch(1)/build/windows/x64/runner/Debug/data/flutter_assets/NOTICES.Z
+[   +3 ms]   -- Installing: C:/Users/rudra/OneDrive/Desktop/Projects/Glucopatch(1)/build/windows/x64/runner/Debug/data/flutter_assets/packages
+[   +1 ms]   -- Installing: C:/Users/rudra/OneDrive/Desktop/Projects/Glucopatch(1)/build/windows/x64/runner/Debug/data/flutter_assets/packages/cupertino_icons
+[   +2 ms]   -- Installing: C:/Users/rudra/OneDrive/Desktop/Projects/Glucopatch(1)/build/windows/x64/runner/Debug/data/flutter_assets/packages/cupertino_icons/assets
+[   +2 ms]   -- Installing: C:/Users/rudra/OneDrive/Desktop/Projects/Glucopatch(1)/build/windows/x64/runner/Debug/data/flutter_assets/packages/cupertino_icons/assets/CupertinoIcons.ttf
+[   +4 ms]   -- Installing: C:/Users/rudra/OneDrive/Desktop/Projects/Glucopatch(1)/build/windows/x64/runner/Debug/data/flutter_assets/shaders
+[   +1 ms]   -- Installing: C:/Users/rudra/OneDrive/Desktop/Projects/Glucopatch(1)/build/windows/x64/runner/Debug/data/flutter_assets/shaders/ink_sparkle.frag
+[   +2 ms]   -- Installing: C:/Users/rudra/OneDrive/Desktop/Projects/Glucopatch(1)/build/windows/x64/runner/Debug/data/flutter_assets/shaders/stretch_effect.frag
+[  +20 ms] FinalizeBuildStatus:
+[        ]   Deleting file "x64\Debug\INSTALL\INSTALL.tlog\unsuccessfulbuild".
+[        ]   Touching "x64\Debug\INSTALL\INSTALL.tlog\INSTALL.lastbuildstate".
+[        ] Done Building Project "C:\Users\rudra\OneDrive\Desktop\Projects\Glucopatch(1)\build\windows\x64\INSTALL.vcxproj" (default targets).
+[  +11 ms] Build succeeded.
+[        ]     0 Warning(s)
+[        ]     0 Error(s)
+[        ] Time Elapsed 00:02:33.36
+[  +42 ms] Building Windows application... (completed in 191.1s)
+[   +2 ms] ΓêÜ Built build\windows\x64\runner\Debug\glucopatch.exe
+[        ] "flutter windows" took 1,94,198ms.
+[  +92 ms] Running 1 shutdown hook
+[   +1 ms] Shutdown hooks complete
+[ +268 ms] exiting with code 0
